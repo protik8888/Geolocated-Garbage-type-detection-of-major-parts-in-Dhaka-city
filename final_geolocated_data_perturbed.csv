@@ -1,0 +1,1397 @@
+image_path,image_name,latitude,longitude,source
+ML DATASET KKR\Airport\airport_01.jpg,airport_01.jpg,23.777798,90.425649,IMPUTED_PERTURBED
+ML DATASET KKR\Airport\airport_02.jpg,airport_02.jpg,23.750256,90.394393,IMPUTED_PERTURBED
+ML DATASET KKR\Airport\airport_03.jpg,airport_03.jpg,23.733337,90.394351,IMPUTED_PERTURBED
+ML DATASET KKR\Airport\airport_04.jpg,airport_04.jpg,23.750620,90.394689,IMPUTED_PERTURBED
+ML DATASET KKR\Airport\airport_05.jpg,airport_05.jpg,23.732008,90.385076,IMPUTED_PERTURBED
+ML DATASET KKR\Airport\airport_06.jpg,airport_06.jpg,23.854721,90.405052,EXTRACTED
+ML DATASET KKR\Airport\airport_07.jpg,airport_07.jpg,23.854721,90.405052,EXTRACTED
+ML DATASET KKR\Airport\airport_08.jpg,airport_08.jpg,23.854179,90.404915,EXTRACTED
+ML DATASET KKR\Airport\airport_09.jpg,airport_09.jpg,23.854179,90.404915,EXTRACTED
+ML DATASET KKR\Airport\airport_10.jpg,airport_10.jpg,23.854179,90.404915,EXTRACTED
+ML DATASET KKR\Airport\airport_100.jpg,airport_100.jpg,23.858725,90.406509,EXTRACTED
+ML DATASET KKR\Airport\airport_101.jpg,airport_101.jpg,23.857922,90.406586,EXTRACTED
+ML DATASET KKR\Airport\airport_102.jpg,airport_102.jpg,23.857922,90.406586,EXTRACTED
+ML DATASET KKR\Airport\airport_103.jpg,airport_103.jpg,23.857424,90.406174,EXTRACTED
+ML DATASET KKR\Airport\airport_104.jpg,airport_104.jpg,23.857424,90.406174,EXTRACTED
+ML DATASET KKR\Airport\airport_105.jpg,airport_105.jpg,23.857424,90.406174,EXTRACTED
+ML DATASET KKR\Airport\airport_106.jpg,airport_106.jpg,23.857372,90.406281,EXTRACTED
+ML DATASET KKR\Airport\airport_107.jpg,airport_107.jpg,23.857349,90.406380,EXTRACTED
+ML DATASET KKR\Airport\airport_108.jpg,airport_108.jpg,23.856600,90.406120,EXTRACTED
+ML DATASET KKR\Airport\airport_109.jpg,airport_109.jpg,23.856680,90.406082,EXTRACTED
+ML DATASET KKR\Airport\airport_11.jpg,airport_11.jpg,23.854549,90.405037,EXTRACTED
+ML DATASET KKR\Airport\airport_110.jpg,airport_110.jpg,23.856680,90.406082,EXTRACTED
+ML DATASET KKR\Airport\airport_111.jpg,airport_111.jpg,23.856680,90.406082,EXTRACTED
+ML DATASET KKR\Airport\airport_112.jpg,airport_112.jpg,23.856707,90.405861,EXTRACTED
+ML DATASET KKR\Airport\airport_113.jpg,airport_113.jpg,23.855831,90.406792,EXTRACTED
+ML DATASET KKR\Airport\airport_114.jpg,airport_114.jpg,23.854519,90.406181,EXTRACTED
+ML DATASET KKR\Airport\airport_115.jpg,airport_115.jpg,23.852795,90.406113,EXTRACTED
+ML DATASET KKR\Airport\airport_116.jpg,airport_116.jpg,23.852573,90.406281,EXTRACTED
+ML DATASET KKR\Airport\airport_117.jpg,airport_117.jpg,23.852573,90.406281,EXTRACTED
+ML DATASET KKR\Airport\airport_118.jpg,airport_118.jpg,23.852699,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_119.jpg,airport_119.jpg,23.852699,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_12.jpg,airport_12.jpg,23.854162,90.404877,EXTRACTED
+ML DATASET KKR\Airport\airport_120.jpg,airport_120.jpg,23.852699,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_121.jpg,airport_121.jpg,23.852095,90.406837,EXTRACTED
+ML DATASET KKR\Airport\airport_122.jpg,airport_122.jpg,23.852095,90.406837,EXTRACTED
+ML DATASET KKR\Airport\airport_123.jpg,airport_123.jpg,23.852036,90.407501,EXTRACTED
+ML DATASET KKR\Airport\airport_124.jpg,airport_124.jpg,23.852036,90.407501,EXTRACTED
+ML DATASET KKR\Airport\airport_125.jpg,airport_125.jpg,23.851627,90.408211,EXTRACTED
+ML DATASET KKR\Airport\airport_126.jpg,airport_126.jpg,23.851517,90.408676,EXTRACTED
+ML DATASET KKR\Airport\airport_127.jpg,airport_127.jpg,23.851517,90.408676,EXTRACTED
+ML DATASET KKR\Airport\airport_128.jpg,airport_128.jpg,23.851517,90.408676,EXTRACTED
+ML DATASET KKR\Airport\airport_129.jpg,airport_129.jpg,23.850758,90.409126,EXTRACTED
+ML DATASET KKR\Airport\airport_13.jpg,airport_13.jpg,23.854162,90.404877,EXTRACTED
+ML DATASET KKR\Airport\airport_130.jpg,airport_130.jpg,23.851112,90.409599,EXTRACTED
+ML DATASET KKR\Airport\airport_131.jpg,airport_131.jpg,23.850880,90.409470,EXTRACTED
+ML DATASET KKR\Airport\airport_132.jpg,airport_132.jpg,23.850880,90.409470,EXTRACTED
+ML DATASET KKR\Airport\airport_133.jpg,airport_133.jpg,23.850880,90.409470,EXTRACTED
+ML DATASET KKR\Airport\airport_134.jpg,airport_134.jpg,23.850880,90.409470,EXTRACTED
+ML DATASET KKR\Airport\airport_135.jpg,airport_135.jpg,23.850880,90.409470,EXTRACTED
+ML DATASET KKR\Airport\airport_136.jpg,airport_136.jpg,23.850880,90.409470,EXTRACTED
+ML DATASET KKR\Airport\airport_137.jpg,airport_137.jpg,23.850880,90.409470,EXTRACTED
+ML DATASET KKR\Airport\airport_14.jpg,airport_14.jpg,23.854162,90.404877,EXTRACTED
+ML DATASET KKR\Airport\airport_15.jpg,airport_15.jpg,23.854162,90.404877,EXTRACTED
+ML DATASET KKR\Airport\airport_16.jpg,airport_16.jpg,23.854162,90.404877,EXTRACTED
+ML DATASET KKR\Airport\airport_17.jpg,airport_17.jpg,23.853636,90.404961,EXTRACTED
+ML DATASET KKR\Airport\airport_18.jpg,airport_18.jpg,23.853636,90.404961,EXTRACTED
+ML DATASET KKR\Airport\airport_19.jpg,airport_19.jpg,23.853636,90.404961,EXTRACTED
+ML DATASET KKR\Airport\airport_20.jpg,airport_20.jpg,23.853727,90.405281,EXTRACTED
+ML DATASET KKR\Airport\airport_21.jpg,airport_21.jpg,23.853617,90.405228,EXTRACTED
+ML DATASET KKR\Airport\airport_22.jpg,airport_22.jpg,23.853617,90.405228,EXTRACTED
+ML DATASET KKR\Airport\airport_23.jpg,airport_23.jpg,23.853617,90.405228,EXTRACTED
+ML DATASET KKR\Airport\airport_24.jpg,airport_24.jpg,23.853617,90.405228,EXTRACTED
+ML DATASET KKR\Airport\airport_25.jpg,airport_25.jpg,23.853617,90.405228,EXTRACTED
+ML DATASET KKR\Airport\airport_26.jpg,airport_26.jpg,23.853462,90.405685,EXTRACTED
+ML DATASET KKR\Airport\airport_27.jpg,airport_27.jpg,23.852995,90.406044,EXTRACTED
+ML DATASET KKR\Airport\airport_28.jpg,airport_28.jpg,23.852995,90.406044,EXTRACTED
+ML DATASET KKR\Airport\airport_29.jpg,airport_29.jpg,23.852900,90.406113,EXTRACTED
+ML DATASET KKR\Airport\airport_30.jpg,airport_30.jpg,23.852900,90.406113,EXTRACTED
+ML DATASET KKR\Airport\airport_31.jpg,airport_31.jpg,23.852913,90.406136,EXTRACTED
+ML DATASET KKR\Airport\airport_32.jpg,airport_32.jpg,23.852823,90.406265,EXTRACTED
+ML DATASET KKR\Airport\airport_33.jpg,airport_33.jpg,23.852823,90.406265,EXTRACTED
+ML DATASET KKR\Airport\airport_34.jpg,airport_34.jpg,23.852394,90.406418,EXTRACTED
+ML DATASET KKR\Airport\airport_35.jpg,airport_35.jpg,23.852394,90.406418,EXTRACTED
+ML DATASET KKR\Airport\airport_36.jpg,airport_36.jpg,23.852394,90.406418,EXTRACTED
+ML DATASET KKR\Airport\airport_37.jpg,airport_37.jpg,23.852394,90.406418,EXTRACTED
+ML DATASET KKR\Airport\airport_38.jpg,airport_38.jpg,23.852394,90.406418,EXTRACTED
+ML DATASET KKR\Airport\airport_39.jpg,airport_39.jpg,23.852394,90.406418,EXTRACTED
+ML DATASET KKR\Airport\airport_40.jpg,airport_40.jpg,23.852394,90.406418,EXTRACTED
+ML DATASET KKR\Airport\airport_41.jpg,airport_41.jpg,23.852394,90.406418,EXTRACTED
+ML DATASET KKR\Airport\airport_42.jpg,airport_42.jpg,23.852394,90.406418,EXTRACTED
+ML DATASET KKR\Airport\airport_43.jpg,airport_43.jpg,23.852394,90.406418,EXTRACTED
+ML DATASET KKR\Airport\airport_44.jpg,airport_44.jpg,23.851221,90.409889,EXTRACTED
+ML DATASET KKR\Airport\airport_45.jpg,airport_45.jpg,23.851221,90.409889,EXTRACTED
+ML DATASET KKR\Airport\airport_46.jpg,airport_46.jpg,23.851221,90.409889,EXTRACTED
+ML DATASET KKR\Airport\airport_47.jpg,airport_47.jpg,23.851221,90.409889,EXTRACTED
+ML DATASET KKR\Airport\airport_48.jpg,airport_48.jpg,23.851221,90.409889,EXTRACTED
+ML DATASET KKR\Airport\airport_49.jpg,airport_49.jpg,23.851221,90.409889,EXTRACTED
+ML DATASET KKR\Airport\airport_50.jpg,airport_50.jpg,23.851221,90.409889,EXTRACTED
+ML DATASET KKR\Airport\airport_51.jpg,airport_51.jpg,23.851221,90.409889,EXTRACTED
+ML DATASET KKR\Airport\airport_52.jpg,airport_52.jpg,23.851221,90.409889,EXTRACTED
+ML DATASET KKR\Airport\airport_53.jpg,airport_53.jpg,23.851393,90.408707,EXTRACTED
+ML DATASET KKR\Airport\airport_54.jpg,airport_54.jpg,23.851393,90.408707,EXTRACTED
+ML DATASET KKR\Airport\airport_55.jpg,airport_55.jpg,23.851393,90.408707,EXTRACTED
+ML DATASET KKR\Airport\airport_56.jpg,airport_56.jpg,23.851393,90.408707,EXTRACTED
+ML DATASET KKR\Airport\airport_57.jpg,airport_57.jpg,23.851393,90.408707,EXTRACTED
+ML DATASET KKR\Airport\airport_58.jpg,airport_58.jpg,23.852877,90.406189,EXTRACTED
+ML DATASET KKR\Airport\airport_59.jpg,airport_59.jpg,23.852877,90.406189,EXTRACTED
+ML DATASET KKR\Airport\airport_60.jpg,airport_60.jpg,23.852877,90.406189,EXTRACTED
+ML DATASET KKR\Airport\airport_61.jpg,airport_61.jpg,23.852877,90.406189,EXTRACTED
+ML DATASET KKR\Airport\airport_62.jpg,airport_62.jpg,23.851971,90.406593,EXTRACTED
+ML DATASET KKR\Airport\airport_63.jpg,airport_63.jpg,23.851971,90.406593,EXTRACTED
+ML DATASET KKR\Airport\airport_64.jpg,airport_64.jpg,23.851971,90.406593,EXTRACTED
+ML DATASET KKR\Airport\airport_65.jpg,airport_65.jpg,23.852900,90.406136,EXTRACTED
+ML DATASET KKR\Airport\airport_66.jpg,airport_66.jpg,23.852900,90.406136,EXTRACTED
+ML DATASET KKR\Airport\airport_67.jpg,airport_67.jpg,23.852900,90.406136,EXTRACTED
+ML DATASET KKR\Airport\airport_68.jpg,airport_68.jpg,23.853018,90.406105,EXTRACTED
+ML DATASET KKR\Airport\airport_69.jpg,airport_69.jpg,23.853018,90.406105,EXTRACTED
+ML DATASET KKR\Airport\airport_70.jpg,airport_70.jpg,23.853018,90.406105,EXTRACTED
+ML DATASET KKR\Airport\airport_71.jpg,airport_71.jpg,23.853018,90.406105,EXTRACTED
+ML DATASET KKR\Airport\airport_72.jpg,airport_72.jpg,23.853018,90.406105,EXTRACTED
+ML DATASET KKR\Airport\airport_73.jpg,airport_73.jpg,23.853018,90.406105,EXTRACTED
+ML DATASET KKR\Airport\airport_74.jpg,airport_74.jpg,23.854773,90.406227,EXTRACTED
+ML DATASET KKR\Airport\airport_75.jpg,airport_75.jpg,23.854773,90.406227,EXTRACTED
+ML DATASET KKR\Airport\airport_76.jpg,airport_76.jpg,23.854773,90.406227,EXTRACTED
+ML DATASET KKR\Airport\airport_77.jpg,airport_77.jpg,23.854773,90.406227,EXTRACTED
+ML DATASET KKR\Airport\airport_78.jpg,airport_78.jpg,23.855394,90.406662,EXTRACTED
+ML DATASET KKR\Airport\airport_79.jpg,airport_79.jpg,23.855728,90.406326,EXTRACTED
+ML DATASET KKR\Airport\airport_80.jpg,airport_80.jpg,23.855728,90.406326,EXTRACTED
+ML DATASET KKR\Airport\airport_81.jpg,airport_81.jpg,23.856539,90.406136,EXTRACTED
+ML DATASET KKR\Airport\airport_82.jpg,airport_82.jpg,23.856722,90.406189,EXTRACTED
+ML DATASET KKR\Airport\airport_83.jpg,airport_83.jpg,23.857388,90.406174,EXTRACTED
+ML DATASET KKR\Airport\airport_84.jpg,airport_84.jpg,23.857388,90.406174,EXTRACTED
+ML DATASET KKR\Airport\airport_85.jpg,airport_85.jpg,23.857466,90.406006,EXTRACTED
+ML DATASET KKR\Airport\airport_86.jpg,airport_86.jpg,23.857466,90.406006,EXTRACTED
+ML DATASET KKR\Airport\airport_87.jpg,airport_87.jpg,23.857208,90.406403,EXTRACTED
+ML DATASET KKR\Airport\airport_88.jpg,airport_88.jpg,23.857594,90.406349,EXTRACTED
+ML DATASET KKR\Airport\airport_89.jpg,airport_89.jpg,23.857491,90.406471,EXTRACTED
+ML DATASET KKR\Airport\airport_90.jpg,airport_90.jpg,23.858149,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_91.jpg,airport_91.jpg,23.858149,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_92.jpg,airport_92.jpg,23.858149,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_93.jpg,airport_93.jpg,23.858149,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_94.jpg,airport_94.jpg,23.858149,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_95.jpg,airport_95.jpg,23.858149,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_96.jpg,airport_96.jpg,23.858149,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_97.jpg,airport_97.jpg,23.858149,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_98.jpg,airport_98.jpg,23.858149,90.406242,EXTRACTED
+ML DATASET KKR\Airport\airport_99.jpg,airport_99.jpg,23.858149,90.406242,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_01.jpg,karwanbazar_k_01.jpg,23.750193,90.393661,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_02.jpg,karwanbazar_k_02.jpg,23.750193,90.393661,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_03.jpg,karwanbazar_k_03.jpg,23.750193,90.393661,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_04.jpg,karwanbazar_k_04.jpg,23.750193,90.393661,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_05.jpg,karwanbazar_k_05.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_06.jpg,karwanbazar_k_06.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_07.jpg,karwanbazar_k_07.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_08.jpg,karwanbazar_k_08.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_09.jpg,karwanbazar_k_09.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_10.jpg,karwanbazar_k_10.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_100.jpg,karwanbazar_k_100.jpg,23.752691,90.394424,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_101.jpg,karwanbazar_k_101.jpg,23.752663,90.393578,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_102.jpg,karwanbazar_k_102.jpg,23.752424,90.392723,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_103.jpg,karwanbazar_k_103.jpg,23.752424,90.392723,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_104.jpg,karwanbazar_k_104.jpg,23.752424,90.392723,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_105.jpg,karwanbazar_k_105.jpg,23.752424,90.392723,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_106.jpg,karwanbazar_k_106.jpg,23.752424,90.392723,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_107.jpg,karwanbazar_k_107.jpg,23.752424,90.392723,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_108.jpg,karwanbazar_k_108.jpg,23.751554,90.392738,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_109.jpg,karwanbazar_k_109.jpg,23.751554,90.392738,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_11.jpg,karwanbazar_k_11.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_110.jpg,karwanbazar_k_110.jpg,23.750055,90.392929,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_111.jpg,karwanbazar_k_111.jpg,23.750055,90.392929,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_112.jpg,karwanbazar_k_112.jpg,23.750282,90.392685,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_113.jpg,karwanbazar_k_113.jpg,23.750282,90.392685,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_114.jpg,karwanbazar_k_114.jpg,23.750282,90.392685,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_115.jpg,karwanbazar_k_115.jpg,23.750282,90.392685,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_116.jpg,karwanbazar_k_116.jpg,23.750282,90.392685,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_117.jpg,karwanbazar_k_117.jpg,23.751080,90.390289,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_118.jpg,karwanbazar_k_118.jpg,23.751003,90.389175,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_119.jpg,karwanbazar_k_119.jpg,23.751003,90.389175,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_12.jpg,karwanbazar_k_12.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_120.jpg,karwanbazar_k_120.jpg,23.751003,90.389175,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_121.jpg,karwanbazar_k_121.jpg,23.751003,90.389175,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_122.jpg,karwanbazar_k_122.jpg,23.751003,90.389175,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_123.jpg,karwanbazar_k_123.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_124.jpg,karwanbazar_k_124.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_125.jpg,karwanbazar_k_125.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_126.jpg,karwanbazar_k_126.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_127.jpg,karwanbazar_k_127.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_128.jpg,karwanbazar_k_128.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_129.jpg,karwanbazar_k_129.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_13.jpg,karwanbazar_k_13.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_130.jpg,karwanbazar_k_130.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_131.jpg,karwanbazar_k_131.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_132.jpg,karwanbazar_k_132.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_133.jpg,karwanbazar_k_133.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_134.jpg,karwanbazar_k_134.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_135.jpg,karwanbazar_k_135.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_136.jpg,karwanbazar_k_136.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_137.jpg,karwanbazar_k_137.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_138.jpg,karwanbazar_k_138.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_139.jpg,karwanbazar_k_139.jpg,23.739187,90.386757,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_14.jpg,karwanbazar_k_14.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_140.jpg,karwanbazar_k_140.jpg,23.738802,90.386574,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_141.jpg,karwanbazar_k_141.jpg,23.738825,90.383224,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_142.jpg,karwanbazar_k_142.jpg,23.738825,90.383224,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_143.jpg,karwanbazar_k_143.jpg,23.738825,90.383224,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_144.jpg,karwanbazar_k_144.jpg,23.738825,90.383224,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_145.jpg,karwanbazar_k_145.jpg,23.739567,90.383514,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_146.jpg,karwanbazar_k_146.jpg,23.738220,90.383575,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_147.jpg,karwanbazar_k_147.jpg,23.738220,90.383575,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_148.jpg,karwanbazar_k_148.jpg,23.738220,90.383575,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_149.jpg,karwanbazar_k_149.jpg,23.738220,90.383575,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_15.jpg,karwanbazar_k_15.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_150.jpg,karwanbazar_k_150.jpg,23.738220,90.383575,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_151.jpg,karwanbazar_k_151.jpg,23.738220,90.383575,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_152.jpg,karwanbazar_k_152.jpg,23.738220,90.383575,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_153.jpg,karwanbazar_k_153.jpg,23.738220,90.383575,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_154.jpg,karwanbazar_k_154.jpg,23.738220,90.383575,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_155.jpg,karwanbazar_k_155.jpg,23.738220,90.383575,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_156.jpg,karwanbazar_k_156.jpg,23.738291,90.383842,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_157.jpg,karwanbazar_k_157.jpg,23.738287,90.383835,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_158.jpg,karwanbazar_k_158.jpg,23.738451,90.383812,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_159.jpg,karwanbazar_k_159.jpg,23.738451,90.383812,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_16.jpg,karwanbazar_k_16.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_17.jpg,karwanbazar_k_17.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_18.jpg,karwanbazar_k_18.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_19.jpg,karwanbazar_k_19.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_20.jpg,karwanbazar_k_20.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_21.jpg,karwanbazar_k_21.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_22.jpg,karwanbazar_k_22.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_23.jpg,karwanbazar_k_23.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_24.jpg,karwanbazar_k_24.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_25.jpg,karwanbazar_k_25.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_26.jpg,karwanbazar_k_26.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_27.jpg,karwanbazar_k_27.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_28.jpg,karwanbazar_k_28.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_29.jpg,karwanbazar_k_29.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_30.jpg,karwanbazar_k_30.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_31.jpg,karwanbazar_k_31.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_32.jpg,karwanbazar_k_32.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_33.jpg,karwanbazar_k_33.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_34.jpg,karwanbazar_k_34.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_35.jpg,karwanbazar_k_35.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_36.jpg,karwanbazar_k_36.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_37.jpg,karwanbazar_k_37.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_38.jpg,karwanbazar_k_38.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_39.jpg,karwanbazar_k_39.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_40.jpg,karwanbazar_k_40.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_41.jpg,karwanbazar_k_41.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_42.jpg,karwanbazar_k_42.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_43.jpg,karwanbazar_k_43.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_44.jpg,karwanbazar_k_44.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_45.jpg,karwanbazar_k_45.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_46.jpg,karwanbazar_k_46.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_47.jpg,karwanbazar_k_47.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_48.jpg,karwanbazar_k_48.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_49.jpg,karwanbazar_k_49.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_50.jpg,karwanbazar_k_50.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_51.jpg,karwanbazar_k_51.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_52.jpg,karwanbazar_k_52.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_53.jpg,karwanbazar_k_53.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_54.jpg,karwanbazar_k_54.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_55.jpg,karwanbazar_k_55.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_56.jpg,karwanbazar_k_56.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_57.jpg,karwanbazar_k_57.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_58.jpg,karwanbazar_k_58.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_59.jpg,karwanbazar_k_59.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_60.jpg,karwanbazar_k_60.jpg,23.750259,90.394173,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_61.jpg,karwanbazar_k_61.jpg,23.750696,90.394409,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_62.jpg,karwanbazar_k_62.jpg,23.750696,90.394409,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_63.jpg,karwanbazar_k_63.jpg,23.750696,90.394409,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_64.jpg,karwanbazar_k_64.jpg,23.750696,90.394409,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_65.jpg,karwanbazar_k_65.jpg,23.750696,90.394409,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_66.jpg,karwanbazar_k_66.jpg,23.750696,90.394409,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_67.jpg,karwanbazar_k_67.jpg,23.750696,90.394409,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_68.jpg,karwanbazar_k_68.jpg,23.750696,90.394409,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_69.jpg,karwanbazar_k_69.jpg,23.750696,90.394409,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_70.jpg,karwanbazar_k_70.jpg,23.753670,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_71.jpg,karwanbazar_k_71.jpg,23.753670,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_72.jpg,karwanbazar_k_72.jpg,23.751438,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_73.jpg,karwanbazar_k_73.jpg,23.751438,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_74.jpg,karwanbazar_k_74.jpg,23.751438,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_75.jpg,karwanbazar_k_75.jpg,23.751438,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_76.jpg,karwanbazar_k_76.jpg,23.751438,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_77.jpg,karwanbazar_k_77.jpg,23.751438,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_78.jpg,karwanbazar_k_78.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_79.jpg,karwanbazar_k_79.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_80.jpg,karwanbazar_k_80.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_81.jpg,karwanbazar_k_81.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_82.jpg,karwanbazar_k_82.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_83.jpg,karwanbazar_k_83.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_84.jpg,karwanbazar_k_84.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_85.jpg,karwanbazar_k_85.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_86.jpg,karwanbazar_k_86.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_87.jpg,karwanbazar_k_87.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_88.jpg,karwanbazar_k_88.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_89.jpg,karwanbazar_k_89.jpg,23.751810,90.394707,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_90.jpg,karwanbazar_k_90.jpg,23.751810,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_91.jpg,karwanbazar_k_91.jpg,23.751810,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_92.jpg,karwanbazar_k_92.jpg,23.751810,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_93.jpg,karwanbazar_k_93.jpg,23.751810,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_94.jpg,karwanbazar_k_94.jpg,23.751810,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_95.jpg,karwanbazar_k_95.jpg,23.751810,90.394997,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_96.jpg,karwanbazar_k_96.jpg,23.752691,90.394424,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_97.jpg,karwanbazar_k_97.jpg,23.752691,90.394424,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_98.jpg,karwanbazar_k_98.jpg,23.752691,90.394424,EXTRACTED
+ML DATASET KKR\Karwanbazar\karwanbazar_k_99.jpg,karwanbazar_k_99.jpg,23.752691,90.394424,EXTRACTED
+ML DATASET KKR\Kuril\kuril_01.jpg,kuril_01.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_02.jpg,kuril_02.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_03.jpg,kuril_03.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_04.jpg,kuril_04.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_05.jpg,kuril_05.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_06.jpg,kuril_06.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_07.jpg,kuril_07.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_08.jpg,kuril_08.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_09.jpg,kuril_09.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_10.jpg,kuril_10.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_11.jpg,kuril_11.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_12.jpg,kuril_12.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_13.jpg,kuril_13.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_14.jpg,kuril_14.jpg,23.820250,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_15.jpg,kuril_15.jpg,23.820213,90.420731,EXTRACTED
+ML DATASET KKR\Kuril\kuril_16.jpg,kuril_16.jpg,23.820213,90.420731,EXTRACTED
+ML DATASET KKR\Kuril\kuril_17.jpg,kuril_17.jpg,23.820213,90.420731,EXTRACTED
+ML DATASET KKR\Kuril\kuril_18.jpg,kuril_18.jpg,23.820169,90.420532,EXTRACTED
+ML DATASET KKR\Kuril\kuril_19.jpg,kuril_19.jpg,23.820169,90.420532,EXTRACTED
+ML DATASET KKR\Kuril\kuril_20.jpg,kuril_20.jpg,23.819448,90.420120,EXTRACTED
+ML DATASET KKR\Kuril\kuril_21.jpg,kuril_21.jpg,23.819448,90.420120,EXTRACTED
+ML DATASET KKR\Kuril\kuril_22.jpg,kuril_22.jpg,23.819448,90.420120,EXTRACTED
+ML DATASET KKR\Kuril\kuril_23.jpg,kuril_23.jpg,23.819456,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_24.jpg,kuril_24.jpg,23.819456,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_25.jpg,kuril_25.jpg,23.819456,90.420418,EXTRACTED
+ML DATASET KKR\Kuril\kuril_26.jpg,kuril_26.jpg,23.819530,90.419647,EXTRACTED
+ML DATASET KKR\Kuril\kuril_27.jpg,kuril_27.jpg,23.819530,90.419647,EXTRACTED
+ML DATASET KKR\Kuril\kuril_28.jpg,kuril_28.jpg,23.819530,90.419647,EXTRACTED
+ML DATASET KKR\Kuril\kuril_29.jpg,kuril_29.jpg,23.819530,90.419647,EXTRACTED
+ML DATASET KKR\Kuril\kuril_30.jpg,kuril_30.jpg,23.819530,90.419647,EXTRACTED
+ML DATASET KKR\Kuril\kuril_31.jpg,kuril_31.jpg,23.819094,90.418236,EXTRACTED
+ML DATASET KKR\Kuril\kuril_32.jpg,kuril_32.jpg,23.819094,90.418236,EXTRACTED
+ML DATASET KKR\Kuril\kuril_33.jpg,kuril_33.jpg,23.819498,90.419739,EXTRACTED
+ML DATASET KKR\Kuril\kuril_34.jpg,kuril_34.jpg,23.819555,90.420212,EXTRACTED
+ML DATASET KKR\Kuril\kuril_35.jpg,kuril_35.jpg,23.819555,90.420212,EXTRACTED
+ML DATASET KKR\Kuril\kuril_36.jpg,kuril_36.jpg,23.819555,90.420212,EXTRACTED
+ML DATASET KKR\Kuril\kuril_37.jpg,kuril_37.jpg,23.819555,90.420212,EXTRACTED
+ML DATASET KKR\Kuril\kuril_38.jpg,kuril_38.jpg,23.820469,90.419975,EXTRACTED
+ML DATASET KKR\Kuril\kuril_39.jpg,kuril_39.jpg,23.821096,90.419624,EXTRACTED
+ML DATASET KKR\Kuril\kuril_40.jpg,kuril_40.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Kuril\kuril_41.jpg,kuril_41.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Kuril\kuril_42.jpg,kuril_42.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Kuril\kuril_43.jpg,kuril_43.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Kuril\kuril_44.jpg,kuril_44.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Kuril\kuril_45.jpg,kuril_45.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Kuril\kuril_46.jpg,kuril_46.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Kuril\kuril_47.jpg,kuril_47.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Kuril\kuril_48.jpg,kuril_48.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Kuril\kuril_49.jpg,kuril_49.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Kuril\kuril_50.jpg,kuril_50.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Kuril\kuril_51.jpg,kuril_51.jpg,23.821238,90.419601,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_01.jpg,mirpur_11_01.jpg,23.829239,90.364159,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_02.jpg,mirpur_11_02.jpg,23.829239,90.364159,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_03.jpg,mirpur_11_03.jpg,23.829239,90.364159,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_04.jpg,mirpur_11_04.jpg,23.829239,90.364159,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_05.jpg,mirpur_11_05.jpg,23.829239,90.364159,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_06.jpg,mirpur_11_06.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_07.jpg,mirpur_11_07.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_08.jpg,mirpur_11_08.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_09.jpg,mirpur_11_09.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_10.jpg,mirpur_11_10.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_11.jpg,mirpur_11_11.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_12.jpg,mirpur_11_12.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_13.jpg,mirpur_11_13.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_14.jpg,mirpur_11_14.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_15.jpg,mirpur_11_15.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_16.jpg,mirpur_11_16.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_17.jpg,mirpur_11_17.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_18.jpg,mirpur_11_18.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_19.jpg,mirpur_11_19.jpg,23.828812,90.364151,EXTRACTED
+ML DATASET KKR\Mirpur_11\mirpur_11_20.jpg,mirpur_11_20.jpg,23.827827,90.364372,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_01.jpg,rampura_badda_road_01.jpg,23.768993,90.424034,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_02.jpg,rampura_badda_road_02.jpg,23.769257,90.424156,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_03.jpg,rampura_badda_road_03.jpg,23.769257,90.424156,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_04.jpg,rampura_badda_road_04.jpg,23.769257,90.424156,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_05.jpg,rampura_badda_road_05.jpg,23.769257,90.424156,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_06.jpg,rampura_badda_road_06.jpg,23.769257,90.424156,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_07.jpg,rampura_badda_road_07.jpg,23.769257,90.424156,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_08.jpg,rampura_badda_road_08.jpg,23.769257,90.424156,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_09.jpg,rampura_badda_road_09.jpg,23.769257,90.424156,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_10.jpg,rampura_badda_road_10.jpg,23.770525,90.424675,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_100.jpg,rampura_badda_road_100.jpg,23.786131,90.425522,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_101.jpg,rampura_badda_road_101.jpg,23.786131,90.425522,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_102.jpg,rampura_badda_road_102.jpg,23.786352,90.425652,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_103.jpg,rampura_badda_road_103.jpg,23.786352,90.425652,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_104.jpg,rampura_badda_road_104.jpg,23.786352,90.425652,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_105.jpg,rampura_badda_road_105.jpg,23.786352,90.425652,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_106.jpg,rampura_badda_road_106.jpg,23.786352,90.425652,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_107.jpg,rampura_badda_road_107.jpg,23.786552,90.425484,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_108.jpg,rampura_badda_road_108.jpg,23.787268,90.425583,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_109.jpg,rampura_badda_road_109.jpg,23.787268,90.425583,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_11.jpg,rampura_badda_road_11.jpg,23.770525,90.424675,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_110.jpg,rampura_badda_road_110.jpg,23.787268,90.425583,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_111.jpg,rampura_badda_road_111.jpg,23.787481,90.425529,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_112.jpg,rampura_badda_road_112.jpg,23.787872,90.425354,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_113.jpg,rampura_badda_road_113.jpg,23.787872,90.425354,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_114.jpg,rampura_badda_road_114.jpg,23.787872,90.425354,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_115.jpg,rampura_badda_road_115.jpg,23.787872,90.425354,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_116.jpg,rampura_badda_road_116.jpg,23.787872,90.425354,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_117.jpg,rampura_badda_road_117.jpg,23.787872,90.425354,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_118.jpg,rampura_badda_road_118.jpg,23.788605,90.425278,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_119.jpg,rampura_badda_road_119.jpg,23.788782,90.425247,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_12.jpg,rampura_badda_road_12.jpg,23.770525,90.424675,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_120.jpg,rampura_badda_road_120.jpg,23.788782,90.425247,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_121.jpg,rampura_badda_road_121.jpg,23.788994,90.425209,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_122.jpg,rampura_badda_road_122.jpg,23.789568,90.425560,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_123.jpg,rampura_badda_road_123.jpg,23.789568,90.425560,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_124.jpg,rampura_badda_road_124.jpg,23.789568,90.425560,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_125.jpg,rampura_badda_road_125.jpg,23.789465,90.425201,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_126.jpg,rampura_badda_road_126.jpg,23.789497,90.425201,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_127.jpg,rampura_badda_road_127.jpg,23.789833,90.425125,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_128.jpg,rampura_badda_road_128.jpg,23.789833,90.425125,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_129.jpg,rampura_badda_road_129.jpg,23.789934,90.425011,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_13.jpg,rampura_badda_road_13.jpg,23.770525,90.424675,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_130.jpg,rampura_badda_road_130.jpg,23.790520,90.425011,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_131.jpg,rampura_badda_road_131.jpg,23.790668,90.425278,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_132.jpg,rampura_badda_road_132.jpg,23.790668,90.425278,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_133.jpg,rampura_badda_road_133.jpg,23.790668,90.425278,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_134.jpg,rampura_badda_road_134.jpg,23.790894,90.425446,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_135.jpg,rampura_badda_road_135.jpg,23.790894,90.425446,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_136.jpg,rampura_badda_road_136.jpg,23.790894,90.425446,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_137.jpg,rampura_badda_road_137.jpg,23.791252,90.425896,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_138.jpg,rampura_badda_road_138.jpg,23.791252,90.425896,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_139.jpg,rampura_badda_road_139.jpg,23.791325,90.425087,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_14.jpg,rampura_badda_road_14.jpg,23.770525,90.424675,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_140.jpg,rampura_badda_road_140.jpg,23.791325,90.425087,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_15.jpg,rampura_badda_road_15.jpg,23.770525,90.424675,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_16.jpg,rampura_badda_road_16.jpg,23.770525,90.424675,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_17.jpg,rampura_badda_road_17.jpg,23.770525,90.424675,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_18.jpg,rampura_badda_road_18.jpg,23.771896,90.425507,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_19.jpg,rampura_badda_road_19.jpg,23.771896,90.425507,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_20.jpg,rampura_badda_road_20.jpg,23.771896,90.425507,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_21.jpg,rampura_badda_road_21.jpg,23.771896,90.425507,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_22.jpg,rampura_badda_road_22.jpg,23.772781,90.425728,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_23.jpg,rampura_badda_road_23.jpg,23.772850,90.425713,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_24.jpg,rampura_badda_road_24.jpg,23.772940,90.425812,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_25.jpg,rampura_badda_road_25.jpg,23.772940,90.425812,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_26.jpg,rampura_badda_road_26.jpg,23.773169,90.425606,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_27.jpg,rampura_badda_road_27.jpg,23.773230,90.425590,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_28.jpg,rampura_badda_road_28.jpg,23.773230,90.425590,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_29.jpg,rampura_badda_road_29.jpg,23.773230,90.425590,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_30.jpg,rampura_badda_road_30.jpg,23.773924,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_31.jpg,rampura_badda_road_31.jpg,23.773924,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_32.jpg,rampura_badda_road_32.jpg,23.774387,90.425735,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_33.jpg,rampura_badda_road_33.jpg,23.774387,90.425735,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_34.jpg,rampura_badda_road_34.jpg,23.774462,90.426315,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_35.jpg,rampura_badda_road_35.jpg,23.775236,90.426277,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_36.jpg,rampura_badda_road_36.jpg,23.775236,90.426277,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_37.jpg,rampura_badda_road_37.jpg,23.775236,90.426277,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_38.jpg,rampura_badda_road_38.jpg,23.775236,90.426277,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_39.jpg,rampura_badda_road_39.jpg,23.776154,90.426231,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_40.jpg,rampura_badda_road_40.jpg,23.777086,90.425865,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_41.jpg,rampura_badda_road_41.jpg,23.777428,90.425903,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_42.jpg,rampura_badda_road_42.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_43.jpg,rampura_badda_road_43.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_44.jpg,rampura_badda_road_44.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_45.jpg,rampura_badda_road_45.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_46.jpg,rampura_badda_road_46.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_47.jpg,rampura_badda_road_47.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_48.jpg,rampura_badda_road_48.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_49.jpg,rampura_badda_road_49.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_50.jpg,rampura_badda_road_50.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_51.jpg,rampura_badda_road_51.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_52.jpg,rampura_badda_road_52.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_53.jpg,rampura_badda_road_53.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_54.jpg,rampura_badda_road_54.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_55.jpg,rampura_badda_road_55.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_56.jpg,rampura_badda_road_56.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_57.jpg,rampura_badda_road_57.jpg,23.777580,90.425697,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_58.jpg,rampura_badda_road_58.jpg,23.778311,90.425713,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_59.jpg,rampura_badda_road_59.jpg,23.778803,90.425720,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_60.jpg,rampura_badda_road_60.jpg,23.778803,90.425720,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_61.jpg,rampura_badda_road_61.jpg,23.780020,90.425705,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_62.jpg,rampura_badda_road_62.jpg,23.780020,90.425705,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_63.jpg,rampura_badda_road_63.jpg,23.780020,90.425705,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_64.jpg,rampura_badda_road_64.jpg,23.780020,90.425705,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_65.jpg,rampura_badda_road_65.jpg,23.780020,90.425705,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_66.jpg,rampura_badda_road_66.jpg,23.780020,90.425705,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_67.jpg,rampura_badda_road_67.jpg,23.780020,90.425705,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_68.jpg,rampura_badda_road_68.jpg,23.780020,90.425705,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_69.jpg,rampura_badda_road_69.jpg,23.780020,90.425705,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_70.jpg,rampura_badda_road_70.jpg,23.781168,90.425720,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_71.jpg,rampura_badda_road_71.jpg,23.782452,90.425751,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_72.jpg,rampura_badda_road_72.jpg,23.782452,90.425751,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_73.jpg,rampura_badda_road_73.jpg,23.782452,90.425751,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_74.jpg,rampura_badda_road_74.jpg,23.782452,90.425751,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_75.jpg,rampura_badda_road_75.jpg,23.782452,90.425751,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_76.jpg,rampura_badda_road_76.jpg,23.782452,90.425751,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_77.jpg,rampura_badda_road_77.jpg,23.782452,90.425751,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_78.jpg,rampura_badda_road_78.jpg,23.782452,90.425751,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_79.jpg,rampura_badda_road_79.jpg,23.782452,90.425751,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_80.jpg,rampura_badda_road_80.jpg,23.782452,90.425751,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_81.jpg,rampura_badda_road_81.jpg,23.783911,90.425926,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_82.jpg,rampura_badda_road_82.jpg,23.783911,90.425926,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_83.jpg,rampura_badda_road_83.jpg,23.783911,90.425926,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_84.jpg,rampura_badda_road_84.jpg,23.785013,90.425682,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_85.jpg,rampura_badda_road_85.jpg,23.785013,90.425682,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_86.jpg,rampura_badda_road_86.jpg,23.785583,90.425804,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_87.jpg,rampura_badda_road_87.jpg,23.785583,90.425804,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_88.jpg,rampura_badda_road_88.jpg,23.785583,90.425804,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_89.jpg,rampura_badda_road_89.jpg,23.785583,90.425804,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_90.jpg,rampura_badda_road_90.jpg,23.785583,90.425804,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_91.jpg,rampura_badda_road_91.jpg,23.785583,90.425804,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_92.jpg,rampura_badda_road_92.jpg,23.785828,90.425713,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_93.jpg,rampura_badda_road_93.jpg,23.785828,90.425713,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_94.jpg,rampura_badda_road_94.jpg,23.786131,90.425522,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_95.jpg,rampura_badda_road_95.jpg,23.786131,90.425522,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_96.jpg,rampura_badda_road_96.jpg,23.786131,90.425522,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_97.jpg,rampura_badda_road_97.jpg,23.786131,90.425522,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_98.jpg,rampura_badda_road_98.jpg,23.786131,90.425522,EXTRACTED
+ML DATASET KKR\Rampura badda road\rampura_badda_road_99.jpg,rampura_badda_road_99.jpg,23.786131,90.425522,EXTRACTED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_01.jpg,Sahajadpur_Gulsan_01.jpg,23.851601,90.408631,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_02.jpg,Sahajadpur_Gulsan_02.jpg,23.727176,90.386281,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_03.jpg,Sahajadpur_Gulsan_03.jpg,23.730145,90.385583,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_04.jpg,Sahajadpur_Gulsan_04.jpg,23.769002,90.423833,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_05.jpg,Sahajadpur_Gulsan_05.jpg,23.733160,90.394602,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_06.jpg,Sahajadpur_Gulsan_06.jpg,23.789604,90.425559,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_07.jpg,Sahajadpur_Gulsan_07.jpg,23.728327,90.385706,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_08.jpg,Sahajadpur_Gulsan_08.jpg,23.735250,90.395250,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_09.jpg,Sahajadpur_Gulsan_09.jpg,23.820482,90.420779,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_10.jpg,Sahajadpur_Gulsan_10.jpg,23.852755,90.406189,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_11.jpg,Sahajadpur_Gulsan_11.jpg,23.858047,90.405776,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_12.jpg,Sahajadpur_Gulsan_12.jpg,23.736618,90.395629,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_13.jpg,Sahajadpur_Gulsan_13.jpg,23.759508,90.365809,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_14.jpg,Sahajadpur_Gulsan_14.jpg,23.750255,90.394629,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_15.jpg,Sahajadpur_Gulsan_15.jpg,23.731129,90.385671,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_16.jpg,Sahajadpur_Gulsan_16.jpg,23.738792,90.386547,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_17.jpg,Sahajadpur_Gulsan_17.jpg,23.738504,90.383655,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_18.jpg,Sahajadpur_Gulsan_18.jpg,23.775380,90.426453,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_19.jpg,Sahajadpur_Gulsan_19.jpg,23.856397,90.405993,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_20.jpg,Sahajadpur_Gulsan_20.jpg,23.856577,90.405751,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_21.jpg,Sahajadpur_Gulsan_21.jpg,23.780360,90.425353,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_22.jpg,Sahajadpur_Gulsan_22.jpg,23.737169,90.395526,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_23.jpg,Sahajadpur_Gulsan_23.jpg,23.738498,90.383949,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_24.jpg,Sahajadpur_Gulsan_24.jpg,23.730812,90.385460,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_25.jpg,Sahajadpur_Gulsan_25.jpg,23.729576,90.385589,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_26.jpg,Sahajadpur_Gulsan_26.jpg,23.850904,90.409623,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_27.jpg,Sahajadpur_Gulsan_27.jpg,23.732581,90.385303,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_28.jpg,Sahajadpur_Gulsan_28.jpg,23.732361,90.394821,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_29.jpg,Sahajadpur_Gulsan_29.jpg,23.733410,90.395038,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_30.jpg,Sahajadpur_Gulsan_30.jpg,23.852502,90.406280,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_31.jpg,Sahajadpur_Gulsan_31.jpg,23.829533,90.364406,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_32.jpg,Sahajadpur_Gulsan_32.jpg,23.731750,90.384958,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_33.jpg,Sahajadpur_Gulsan_33.jpg,23.852041,90.406163,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_34.jpg,Sahajadpur_Gulsan_34.jpg,23.733162,90.383218,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_35.jpg,Sahajadpur_Gulsan_35.jpg,23.727319,90.386037,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_36.jpg,Sahajadpur_Gulsan_36.jpg,23.733221,90.394520,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_37.jpg,Sahajadpur_Gulsan_37.jpg,23.777329,90.425826,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_38.jpg,Sahajadpur_Gulsan_38.jpg,23.726402,90.386774,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_39.jpg,Sahajadpur_Gulsan_39.jpg,23.856703,90.406256,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_40.jpg,Sahajadpur_Gulsan_40.jpg,23.785617,90.425709,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_41.jpg,Sahajadpur_Gulsan_41.jpg,23.751241,90.390081,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_42.jpg,Sahajadpur_Gulsan_42.jpg,23.733442,90.385485,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_43.jpg,Sahajadpur_Gulsan_43.jpg,23.821452,90.419220,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_44.jpg,Sahajadpur_Gulsan_44.jpg,23.727312,90.386080,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_45.jpg,Sahajadpur_Gulsan_45.jpg,23.820130,90.420835,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_46.jpg,Sahajadpur_Gulsan_46.jpg,23.733195,90.384727,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_47.jpg,Sahajadpur_Gulsan_47.jpg,23.728823,90.386437,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_48.jpg,Sahajadpur_Gulsan_48.jpg,23.728707,90.385938,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_49.jpg,Sahajadpur_Gulsan_49.jpg,23.750558,90.393865,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_50.jpg,Sahajadpur_Gulsan_50.jpg,23.732928,90.395236,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_51.jpg,Sahajadpur_Gulsan_51.jpg,23.728301,90.386096,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_52.jpg,Sahajadpur_Gulsan_52.jpg,23.789698,90.424712,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_53.jpg,Sahajadpur_Gulsan_53.jpg,23.728678,90.385476,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_54.jpg,Sahajadpur_Gulsan_54.jpg,23.820652,90.420805,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_55.jpg,Sahajadpur_Gulsan_55.jpg,23.734360,90.385101,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_56.jpg,Sahajadpur_Gulsan_56.jpg,23.785793,90.425820,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_57.jpg,Sahajadpur_Gulsan_57.jpg,23.768688,90.424397,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_58.jpg,Sahajadpur_Gulsan_58.jpg,23.724428,90.403260,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_59.jpg,Sahajadpur_Gulsan_59.jpg,23.732938,90.384977,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_60.jpg,Sahajadpur_Gulsan_60.jpg,23.777102,90.426066,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_61.jpg,Sahajadpur_Gulsan_61.jpg,23.728380,90.386458,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_62.jpg,Sahajadpur_Gulsan_62.jpg,23.731787,90.395440,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_63.jpg,Sahajadpur_Gulsan_63.jpg,23.785715,90.425702,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_64.jpg,Sahajadpur_Gulsan_64.jpg,23.724782,90.402676,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_65.jpg,Sahajadpur_Gulsan_65.jpg,23.726991,90.386291,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_66.jpg,Sahajadpur_Gulsan_66.jpg,23.728363,90.400173,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_67.jpg,Sahajadpur_Gulsan_67.jpg,23.750181,90.393578,IMPUTED_PERTURBED
+ML DATASET KKR\Sahajadpur lake\Sahajadpur_Gulsan_68.jpg,Sahajadpur_Gulsan_68.jpg,23.727430,90.386356,IMPUTED_PERTURBED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_01.jpg,tsc_du_new_market_01.jpg,23.738041,90.396347,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_02.jpg,tsc_du_new_market_02.jpg,23.738041,90.396347,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_03.jpg,tsc_du_new_market_03.jpg,23.738041,90.396347,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_04.jpg,tsc_du_new_market_04.jpg,23.738138,90.395714,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_05.jpg,tsc_du_new_market_05.jpg,23.738138,90.395714,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_06.jpg,tsc_du_new_market_06.jpg,23.738138,90.395714,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_07.jpg,tsc_du_new_market_07.jpg,23.738138,90.395714,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_08.jpg,tsc_du_new_market_08.jpg,23.738138,90.395714,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_09.jpg,tsc_du_new_market_09.jpg,23.738138,90.395714,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_10.jpg,tsc_du_new_market_10.jpg,23.738138,90.395714,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_100.jpg,tsc_du_new_market_100.jpg,23.728437,90.399834,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_101.jpg,tsc_du_new_market_101.jpg,23.728437,90.399834,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_102.jpg,tsc_du_new_market_102.jpg,23.728437,90.399834,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_103.jpg,tsc_du_new_market_103.jpg,23.728012,90.399742,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_104.jpg,tsc_du_new_market_104.jpg,23.728012,90.399742,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_105.jpg,tsc_du_new_market_105.jpg,23.728008,90.399292,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_106.jpg,tsc_du_new_market_106.jpg,23.728008,90.399292,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_107.jpg,tsc_du_new_market_107.jpg,23.728008,90.399292,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_108.jpg,tsc_du_new_market_108.jpg,23.727682,90.397903,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_109.jpg,tsc_du_new_market_109.jpg,23.727682,90.397903,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_11.jpg,tsc_du_new_market_11.jpg,23.738138,90.395714,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_110.jpg,tsc_du_new_market_110.jpg,23.727682,90.397903,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_111.jpg,tsc_du_new_market_111.jpg,23.727501,90.397903,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_112.jpg,tsc_du_new_market_112.jpg,23.727501,90.397903,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_113.jpg,tsc_du_new_market_113.jpg,23.728106,90.397537,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_114.jpg,tsc_du_new_market_114.jpg,23.728106,90.397537,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_115.jpg,tsc_du_new_market_115.jpg,23.728106,90.397537,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_116.jpg,tsc_du_new_market_116.jpg,23.728106,90.397537,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_117.jpg,tsc_du_new_market_117.jpg,23.728106,90.397537,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_118.jpg,tsc_du_new_market_118.jpg,23.728106,90.397537,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_119.jpg,tsc_du_new_market_119.jpg,23.728106,90.397537,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_12.jpg,tsc_du_new_market_12.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_120.jpg,tsc_du_new_market_120.jpg,23.728828,90.396255,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_121.jpg,tsc_du_new_market_121.jpg,23.728828,90.396255,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_122.jpg,tsc_du_new_market_122.jpg,23.728828,90.396255,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_123.jpg,tsc_du_new_market_123.jpg,23.729431,90.395599,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_124.jpg,tsc_du_new_market_124.jpg,23.729431,90.395599,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_125.jpg,tsc_du_new_market_125.jpg,23.729702,90.395424,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_126.jpg,tsc_du_new_market_126.jpg,23.729702,90.395424,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_127.jpg,tsc_du_new_market_127.jpg,23.730139,90.395348,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_128.jpg,tsc_du_new_market_128.jpg,23.730139,90.395348,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_129.jpg,tsc_du_new_market_129.jpg,23.730139,90.395348,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_13.jpg,tsc_du_new_market_13.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_130.jpg,tsc_du_new_market_130.jpg,23.730139,90.395348,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_131.jpg,tsc_du_new_market_131.jpg,23.730972,90.395264,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_132.jpg,tsc_du_new_market_132.jpg,23.730972,90.395264,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_133.jpg,tsc_du_new_market_133.jpg,23.731520,90.395149,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_134.jpg,tsc_du_new_market_134.jpg,23.731520,90.395149,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_135.jpg,tsc_du_new_market_135.jpg,23.732691,90.395027,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_136.jpg,tsc_du_new_market_136.jpg,23.732691,90.395027,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_137.jpg,tsc_du_new_market_137.jpg,23.732691,90.395027,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_138.jpg,tsc_du_new_market_138.jpg,23.732691,90.395027,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_139.jpg,tsc_du_new_market_139.jpg,23.732691,90.395027,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_14.jpg,tsc_du_new_market_14.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_140.jpg,tsc_du_new_market_140.jpg,23.732691,90.395027,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_141.jpg,tsc_du_new_market_141.jpg,23.732691,90.395027,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_142.jpg,tsc_du_new_market_142.jpg,23.732691,90.395027,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_143.jpg,tsc_du_new_market_143.jpg,23.732691,90.395027,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_144.jpg,tsc_du_new_market_144.jpg,23.732691,90.395027,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_145.jpg,tsc_du_new_market_145.jpg,23.732866,90.394928,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_146.jpg,tsc_du_new_market_146.jpg,23.732922,90.394890,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_147.jpg,tsc_du_new_market_147.jpg,23.733521,90.394661,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_148.jpg,tsc_du_new_market_148.jpg,23.733519,90.394661,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_149.jpg,tsc_du_new_market_149.jpg,23.733519,90.394661,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_15.jpg,tsc_du_new_market_15.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_150.jpg,tsc_du_new_market_150.jpg,23.733168,90.394524,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_151.jpg,tsc_du_new_market_151.jpg,23.733168,90.394524,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_152.jpg,tsc_du_new_market_152.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_153.jpg,tsc_du_new_market_153.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_154.jpg,tsc_du_new_market_154.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_155.jpg,tsc_du_new_market_155.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_156.jpg,tsc_du_new_market_156.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_157.jpg,tsc_du_new_market_157.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_158.jpg,tsc_du_new_market_158.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_159.jpg,tsc_du_new_market_159.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_16.jpg,tsc_du_new_market_16.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_160.jpg,tsc_du_new_market_160.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_161.jpg,tsc_du_new_market_161.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_162.jpg,tsc_du_new_market_162.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_163.jpg,tsc_du_new_market_163.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_164.jpg,tsc_du_new_market_164.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_165.jpg,tsc_du_new_market_165.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_166.jpg,tsc_du_new_market_166.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_167.jpg,tsc_du_new_market_167.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_168.jpg,tsc_du_new_market_168.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_169.jpg,tsc_du_new_market_169.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_17.jpg,tsc_du_new_market_17.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_170.jpg,tsc_du_new_market_170.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_171.jpg,tsc_du_new_market_171.jpg,23.733065,90.394684,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_172.jpg,tsc_du_new_market_172.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_173.jpg,tsc_du_new_market_173.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_174.jpg,tsc_du_new_market_174.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_175.jpg,tsc_du_new_market_175.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_176.jpg,tsc_du_new_market_176.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_177.jpg,tsc_du_new_market_177.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_178.jpg,tsc_du_new_market_178.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_179.jpg,tsc_du_new_market_179.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_18.jpg,tsc_du_new_market_18.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_180.jpg,tsc_du_new_market_180.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_181.jpg,tsc_du_new_market_181.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_182.jpg,tsc_du_new_market_182.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_183.jpg,tsc_du_new_market_183.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_184.jpg,tsc_du_new_market_184.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_185.jpg,tsc_du_new_market_185.jpg,23.726416,90.386490,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_186.jpg,tsc_du_new_market_186.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_187.jpg,tsc_du_new_market_187.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_188.jpg,tsc_du_new_market_188.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_189.jpg,tsc_du_new_market_189.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_19.jpg,tsc_du_new_market_19.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_190.jpg,tsc_du_new_market_190.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_191.jpg,tsc_du_new_market_191.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_192.jpg,tsc_du_new_market_192.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_193.jpg,tsc_du_new_market_193.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_194.jpg,tsc_du_new_market_194.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_195.jpg,tsc_du_new_market_195.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_196.jpg,tsc_du_new_market_196.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_197.jpg,tsc_du_new_market_197.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_198.jpg,tsc_du_new_market_198.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_199.jpg,tsc_du_new_market_199.jpg,23.726570,90.386452,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_20.jpg,tsc_du_new_market_20.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_200.jpg,tsc_du_new_market_200.jpg,23.726791,90.386551,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_201.jpg,tsc_du_new_market_201.jpg,23.726791,90.386551,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_202.jpg,tsc_du_new_market_202.jpg,23.726791,90.386551,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_203.jpg,tsc_du_new_market_203.jpg,23.726791,90.386551,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_204.jpg,tsc_du_new_market_204.jpg,23.726791,90.386551,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_205.jpg,tsc_du_new_market_205.jpg,23.726791,90.386551,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_206.jpg,tsc_du_new_market_206.jpg,23.726791,90.386551,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_207.jpg,tsc_du_new_market_207.jpg,23.726791,90.386551,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_208.jpg,tsc_du_new_market_208.jpg,23.726791,90.386551,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_209.jpg,tsc_du_new_market_209.jpg,23.726791,90.386551,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_21.jpg,tsc_du_new_market_21.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_210.jpg,tsc_du_new_market_210.jpg,23.726791,90.386551,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_211.jpg,tsc_du_new_market_211.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_212.jpg,tsc_du_new_market_212.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_213.jpg,tsc_du_new_market_213.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_214.jpg,tsc_du_new_market_214.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_215.jpg,tsc_du_new_market_215.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_216.jpg,tsc_du_new_market_216.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_217.jpg,tsc_du_new_market_217.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_218.jpg,tsc_du_new_market_218.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_219.jpg,tsc_du_new_market_219.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_22.jpg,tsc_du_new_market_22.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_220.jpg,tsc_du_new_market_220.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_221.jpg,tsc_du_new_market_221.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_222.jpg,tsc_du_new_market_222.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_223.jpg,tsc_du_new_market_223.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_224.jpg,tsc_du_new_market_224.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_225.jpg,tsc_du_new_market_225.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_226.jpg,tsc_du_new_market_226.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_227.jpg,tsc_du_new_market_227.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_228.jpg,tsc_du_new_market_228.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_229.jpg,tsc_du_new_market_229.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_23.jpg,tsc_du_new_market_23.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_230.jpg,tsc_du_new_market_230.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_231.jpg,tsc_du_new_market_231.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_232.jpg,tsc_du_new_market_232.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_233.jpg,tsc_du_new_market_233.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_234.jpg,tsc_du_new_market_234.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_235.jpg,tsc_du_new_market_235.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_236.jpg,tsc_du_new_market_236.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_237.jpg,tsc_du_new_market_237.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_238.jpg,tsc_du_new_market_238.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_239.jpg,tsc_du_new_market_239.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_24.jpg,tsc_du_new_market_24.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_240.jpg,tsc_du_new_market_240.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_241.jpg,tsc_du_new_market_241.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_242.jpg,tsc_du_new_market_242.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_243.jpg,tsc_du_new_market_243.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_244.jpg,tsc_du_new_market_244.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_245.jpg,tsc_du_new_market_245.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_246.jpg,tsc_du_new_market_246.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_247.jpg,tsc_du_new_market_247.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_248.jpg,tsc_du_new_market_248.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_249.jpg,tsc_du_new_market_249.jpg,23.727291,90.386223,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_25.jpg,tsc_du_new_market_25.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_250.jpg,tsc_du_new_market_250.jpg,23.728474,90.385803,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_251.jpg,tsc_du_new_market_251.jpg,23.728474,90.385803,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_252.jpg,tsc_du_new_market_252.jpg,23.728474,90.385803,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_253.jpg,tsc_du_new_market_253.jpg,23.728474,90.385803,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_254.jpg,tsc_du_new_market_254.jpg,23.728474,90.385803,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_255.jpg,tsc_du_new_market_255.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_256.jpg,tsc_du_new_market_256.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_257.jpg,tsc_du_new_market_257.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_258.jpg,tsc_du_new_market_258.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_259.jpg,tsc_du_new_market_259.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_26.jpg,tsc_du_new_market_26.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_260.jpg,tsc_du_new_market_260.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_261.jpg,tsc_du_new_market_261.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_262.jpg,tsc_du_new_market_262.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_263.jpg,tsc_du_new_market_263.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_264.jpg,tsc_du_new_market_264.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_265.jpg,tsc_du_new_market_265.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_266.jpg,tsc_du_new_market_266.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_267.jpg,tsc_du_new_market_267.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_268.jpg,tsc_du_new_market_268.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_269.jpg,tsc_du_new_market_269.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_27.jpg,tsc_du_new_market_27.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_270.jpg,tsc_du_new_market_270.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_271.jpg,tsc_du_new_market_271.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_272.jpg,tsc_du_new_market_272.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_273.jpg,tsc_du_new_market_273.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_274.jpg,tsc_du_new_market_274.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_275.jpg,tsc_du_new_market_275.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_276.jpg,tsc_du_new_market_276.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_277.jpg,tsc_du_new_market_277.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_278.jpg,tsc_du_new_market_278.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_279.jpg,tsc_du_new_market_279.jpg,23.728424,90.385941,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_28.jpg,tsc_du_new_market_28.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_280.jpg,tsc_du_new_market_280.jpg,23.729893,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_281.jpg,tsc_du_new_market_281.jpg,23.729893,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_282.jpg,tsc_du_new_market_282.jpg,23.729893,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_283.jpg,tsc_du_new_market_283.jpg,23.729893,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_284.jpg,tsc_du_new_market_284.jpg,23.729893,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_285.jpg,tsc_du_new_market_285.jpg,23.729893,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_286.jpg,tsc_du_new_market_286.jpg,23.729893,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_287.jpg,tsc_du_new_market_287.jpg,23.729893,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_288.jpg,tsc_du_new_market_288.jpg,23.729893,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_289.jpg,tsc_du_new_market_289.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_29.jpg,tsc_du_new_market_29.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_290.jpg,tsc_du_new_market_290.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_291.jpg,tsc_du_new_market_291.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_292.jpg,tsc_du_new_market_292.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_293.jpg,tsc_du_new_market_293.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_294.jpg,tsc_du_new_market_294.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_295.jpg,tsc_du_new_market_295.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_296.jpg,tsc_du_new_market_296.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_297.jpg,tsc_du_new_market_297.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_298.jpg,tsc_du_new_market_298.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_299.jpg,tsc_du_new_market_299.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_30.jpg,tsc_du_new_market_30.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_300.jpg,tsc_du_new_market_300.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_301.jpg,tsc_du_new_market_301.jpg,23.729521,90.385574,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_302.jpg,tsc_du_new_market_302.jpg,23.730265,90.385872,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_303.jpg,tsc_du_new_market_303.jpg,23.730638,90.385284,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_304.jpg,tsc_du_new_market_304.jpg,23.730673,90.385666,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_305.jpg,tsc_du_new_market_305.jpg,23.730673,90.385666,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_306.jpg,tsc_du_new_market_306.jpg,23.730673,90.385666,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_307.jpg,tsc_du_new_market_307.jpg,23.730673,90.385666,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_308.jpg,tsc_du_new_market_308.jpg,23.730673,90.385666,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_309.jpg,tsc_du_new_market_309.jpg,23.730673,90.385666,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_31.jpg,tsc_du_new_market_31.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_310.jpg,tsc_du_new_market_310.jpg,23.730673,90.385666,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_311.jpg,tsc_du_new_market_311.jpg,23.730673,90.385666,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_312.jpg,tsc_du_new_market_312.jpg,23.730673,90.385666,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_313.jpg,tsc_du_new_market_313.jpg,23.731342,90.385513,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_314.jpg,tsc_du_new_market_314.jpg,23.731342,90.385513,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_315.jpg,tsc_du_new_market_315.jpg,23.731342,90.385513,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_316.jpg,tsc_du_new_market_316.jpg,23.731342,90.385513,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_317.jpg,tsc_du_new_market_317.jpg,23.731342,90.385513,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_318.jpg,tsc_du_new_market_318.jpg,23.731558,90.385460,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_319.jpg,tsc_du_new_market_319.jpg,23.731703,90.385475,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_32.jpg,tsc_du_new_market_32.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_320.jpg,tsc_du_new_market_320.jpg,23.731674,90.385353,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_321.jpg,tsc_du_new_market_321.jpg,23.731758,90.385345,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_322.jpg,tsc_du_new_market_322.jpg,23.731758,90.385345,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_323.jpg,tsc_du_new_market_323.jpg,23.731758,90.385345,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_324.jpg,tsc_du_new_market_324.jpg,23.731758,90.385345,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_325.jpg,tsc_du_new_market_325.jpg,23.731852,90.385353,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_326.jpg,tsc_du_new_market_326.jpg,23.732622,90.385193,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_327.jpg,tsc_du_new_market_327.jpg,23.732622,90.385193,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_328.jpg,tsc_du_new_market_328.jpg,23.732742,90.385178,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_329.jpg,tsc_du_new_market_329.jpg,23.732742,90.385178,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_33.jpg,tsc_du_new_market_33.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_330.jpg,tsc_du_new_market_330.jpg,23.732742,90.385178,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_331.jpg,tsc_du_new_market_331.jpg,23.732742,90.385178,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_332.jpg,tsc_du_new_market_332.jpg,23.732742,90.385178,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_333.jpg,tsc_du_new_market_333.jpg,23.732742,90.385178,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_334.jpg,tsc_du_new_market_334.jpg,23.732742,90.385178,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_335.jpg,tsc_du_new_market_335.jpg,23.732742,90.385178,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_336.jpg,tsc_du_new_market_336.jpg,23.732742,90.385178,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_337.jpg,tsc_du_new_market_337.jpg,23.732742,90.385178,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_338.jpg,tsc_du_new_market_338.jpg,23.732742,90.385178,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_339.jpg,tsc_du_new_market_339.jpg,23.733221,90.384804,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_34.jpg,tsc_du_new_market_34.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_340.jpg,tsc_du_new_market_340.jpg,23.733772,90.384834,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_341.jpg,tsc_du_new_market_341.jpg,23.733772,90.384834,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_342.jpg,tsc_du_new_market_342.jpg,23.733772,90.384834,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_343.jpg,tsc_du_new_market_343.jpg,23.733772,90.384834,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_344.jpg,tsc_du_new_market_344.jpg,23.734358,90.384697,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_345.jpg,tsc_du_new_market_345.jpg,23.734358,90.384697,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_346.jpg,tsc_du_new_market_346.jpg,23.734358,90.384697,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_347.jpg,tsc_du_new_market_347.jpg,23.734358,90.384697,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_348.jpg,tsc_du_new_market_348.jpg,23.734358,90.384697,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_349.jpg,tsc_du_new_market_349.jpg,23.734358,90.384697,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_35.jpg,tsc_du_new_market_35.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_350.jpg,tsc_du_new_market_350.jpg,23.732874,90.383514,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_351.jpg,tsc_du_new_market_351.jpg,23.732874,90.383514,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_352.jpg,tsc_du_new_market_352.jpg,23.732874,90.383514,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_353.jpg,tsc_du_new_market_353.jpg,23.732498,90.384987,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_354.jpg,tsc_du_new_market_354.jpg,23.732498,90.384987,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_355.jpg,tsc_du_new_market_355.jpg,23.732498,90.384987,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_356.jpg,tsc_du_new_market_356.jpg,23.732498,90.384987,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_357.jpg,tsc_du_new_market_357.jpg,23.732498,90.384987,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_358.jpg,tsc_du_new_market_358.jpg,23.732498,90.384987,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_359.jpg,tsc_du_new_market_359.jpg,23.732498,90.384987,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_36.jpg,tsc_du_new_market_36.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_360.jpg,tsc_du_new_market_360.jpg,23.732498,90.384987,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_361.jpg,tsc_du_new_market_361.jpg,23.732870,90.384697,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_37.jpg,tsc_du_new_market_37.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_38.jpg,tsc_du_new_market_38.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_39.jpg,tsc_du_new_market_39.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_40.jpg,tsc_du_new_market_40.jpg,23.737068,90.395821,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_41.jpg,tsc_du_new_market_41.jpg,23.735140,90.395599,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_42.jpg,tsc_du_new_market_42.jpg,23.735140,90.395599,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_43.jpg,tsc_du_new_market_43.jpg,23.735140,90.395599,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_44.jpg,tsc_du_new_market_44.jpg,23.735140,90.395599,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_45.jpg,tsc_du_new_market_45.jpg,23.735140,90.395599,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_46.jpg,tsc_du_new_market_46.jpg,23.735140,90.395599,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_47.jpg,tsc_du_new_market_47.jpg,23.735140,90.395599,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_48.jpg,tsc_du_new_market_48.jpg,23.735382,90.395477,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_49.jpg,tsc_du_new_market_49.jpg,23.735382,90.395477,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_50.jpg,tsc_du_new_market_50.jpg,23.735449,90.395065,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_51.jpg,tsc_du_new_market_51.jpg,23.735449,90.395065,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_52.jpg,tsc_du_new_market_52.jpg,23.734915,90.394890,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_53.jpg,tsc_du_new_market_53.jpg,23.734915,90.394890,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_54.jpg,tsc_du_new_market_54.jpg,23.734915,90.394890,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_55.jpg,tsc_du_new_market_55.jpg,23.734915,90.394890,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_56.jpg,tsc_du_new_market_56.jpg,23.734915,90.394890,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_57.jpg,tsc_du_new_market_57.jpg,23.734705,90.394707,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_58.jpg,tsc_du_new_market_58.jpg,23.734623,90.394653,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_59.jpg,tsc_du_new_market_59.jpg,23.734978,90.394852,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_60.jpg,tsc_du_new_market_60.jpg,23.734978,90.394852,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_61.jpg,tsc_du_new_market_61.jpg,23.734978,90.394852,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_62.jpg,tsc_du_new_market_62.jpg,23.734978,90.394852,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_63.jpg,tsc_du_new_market_63.jpg,23.734978,90.394852,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_64.jpg,tsc_du_new_market_64.jpg,23.734978,90.394852,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_65.jpg,tsc_du_new_market_65.jpg,23.734959,90.394760,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_66.jpg,tsc_du_new_market_66.jpg,23.734959,90.394760,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_67.jpg,tsc_du_new_market_67.jpg,23.734959,90.394760,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_68.jpg,tsc_du_new_market_68.jpg,23.734959,90.394760,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_69.jpg,tsc_du_new_market_69.jpg,23.733562,90.395493,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_70.jpg,tsc_du_new_market_70.jpg,23.733562,90.395493,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_71.jpg,tsc_du_new_market_71.jpg,23.733562,90.395493,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_72.jpg,tsc_du_new_market_72.jpg,23.733562,90.395493,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_73.jpg,tsc_du_new_market_73.jpg,23.733562,90.395493,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_74.jpg,tsc_du_new_market_74.jpg,23.733562,90.395493,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_75.jpg,tsc_du_new_market_75.jpg,23.733562,90.395493,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_76.jpg,tsc_du_new_market_76.jpg,23.733562,90.395493,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_77.jpg,tsc_du_new_market_77.jpg,23.733566,90.395500,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_78.jpg,tsc_du_new_market_78.jpg,23.733337,90.395439,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_79.jpg,tsc_du_new_market_79.jpg,23.733337,90.395439,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_80.jpg,tsc_du_new_market_80.jpg,23.733337,90.395439,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_81.jpg,tsc_du_new_market_81.jpg,23.733337,90.395439,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_82.jpg,tsc_du_new_market_82.jpg,23.733337,90.395439,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_83.jpg,tsc_du_new_market_83.jpg,23.733337,90.395439,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_84.jpg,tsc_du_new_market_84.jpg,23.733337,90.395439,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_85.jpg,tsc_du_new_market_85.jpg,23.733337,90.395439,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_86.jpg,tsc_du_new_market_86.jpg,23.732176,90.396080,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_87.jpg,tsc_du_new_market_87.jpg,23.732195,90.396042,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_88.jpg,tsc_du_new_market_88.jpg,23.732195,90.396042,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_89.jpg,tsc_du_new_market_89.jpg,23.732195,90.396042,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_90.jpg,tsc_du_new_market_90.jpg,23.732195,90.396042,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_91.jpg,tsc_du_new_market_91.jpg,23.732218,90.396088,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_92.jpg,tsc_du_new_market_92.jpg,23.732218,90.396088,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_93.jpg,tsc_du_new_market_93.jpg,23.732218,90.396088,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_94.jpg,tsc_du_new_market_94.jpg,23.732218,90.396088,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_95.jpg,tsc_du_new_market_95.jpg,23.730827,90.394592,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_96.jpg,tsc_du_new_market_96.jpg,23.730827,90.394592,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_97.jpg,tsc_du_new_market_97.jpg,23.730827,90.394592,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_98.jpg,tsc_du_new_market_98.jpg,23.729530,90.398376,EXTRACTED
+ML DATASET KKR\Tsc_newmarket\tsc_du_new_market_99.jpg,tsc_du_new_market_99.jpg,23.728380,90.399231,EXTRACTED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_01.jpg,karwanbazar_01.jpg,23.787121,90.425502,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_02.jpg,karwanbazar_02.jpg,23.727040,90.385751,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_03.jpg,karwanbazar_03.jpg,23.728779,90.399082,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_04.jpg,karwanbazar_04.jpg,23.857742,90.406608,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_05.jpg,karwanbazar_05.jpg,23.750684,90.393920,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_06.jpg,karwanbazar_06.jpg,23.732696,90.394518,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_07.jpg,karwanbazar_07.jpg,23.733118,90.395353,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_08.jpg,karwanbazar_08.jpg,23.857967,90.406510,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_09.jpg,karwanbazar_09.jpg,23.853921,90.404430,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_10.jpg,karwanbazar_10.jpg,23.738456,90.395251,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_100.jpg,karwanbazar_100.jpg,23.857119,90.405703,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_101.jpg,karwanbazar_101.jpg,23.787454,90.425310,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_102.jpg,karwanbazar_102.jpg,23.777369,90.426031,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_103.jpg,karwanbazar_103.jpg,23.729686,90.385446,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_104.jpg,karwanbazar_104.jpg,23.787670,90.424871,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_105.jpg,karwanbazar_105.jpg,23.726903,90.386723,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_106.jpg,karwanbazar_106.jpg,23.783883,90.425908,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_107.jpg,karwanbazar_107.jpg,23.737347,90.395708,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_108.jpg,karwanbazar_108.jpg,23.827879,90.364788,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_109.jpg,karwanbazar_109.jpg,23.821483,90.420043,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_11.jpg,karwanbazar_11.jpg,23.735540,90.395035,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_110.jpg,karwanbazar_110.jpg,23.750578,90.393239,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_111.jpg,karwanbazar_111.jpg,23.739150,90.387204,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_112.jpg,karwanbazar_112.jpg,23.747782,90.380054,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_113.jpg,karwanbazar_113.jpg,23.732406,90.396167,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_114.jpg,karwanbazar_114.jpg,23.733592,90.384336,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_115.jpg,karwanbazar_115.jpg,23.731117,90.385797,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_116.jpg,karwanbazar_116.jpg,23.731500,90.385162,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_117.jpg,karwanbazar_117.jpg,23.749905,90.393728,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_118.jpg,karwanbazar_118.jpg,23.783677,90.425871,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_119.jpg,karwanbazar_119.jpg,23.735178,90.395181,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_12.jpg,karwanbazar_12.jpg,23.732998,90.394343,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_120.jpg,karwanbazar_120.jpg,23.856241,90.406242,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_121.jpg,karwanbazar_121.jpg,23.727155,90.386490,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_122.jpg,karwanbazar_122.jpg,23.733349,90.395011,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_123.jpg,karwanbazar_123.jpg,23.733556,90.394321,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_124.jpg,karwanbazar_124.jpg,23.854276,90.406475,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_125.jpg,karwanbazar_125.jpg,23.850510,90.409514,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_126.jpg,karwanbazar_126.jpg,23.737114,90.395782,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_127.jpg,karwanbazar_127.jpg,23.731882,90.395252,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_128.jpg,karwanbazar_128.jpg,23.858450,90.405985,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_129.jpg,karwanbazar_129.jpg,23.853353,90.404463,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_13.jpg,karwanbazar_13.jpg,23.857009,90.405899,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_130.jpg,karwanbazar_130.jpg,23.733570,90.385368,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_131.jpg,karwanbazar_131.jpg,23.727173,90.385924,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_132.jpg,karwanbazar_132.jpg,23.733481,90.395327,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_133.jpg,karwanbazar_133.jpg,23.729928,90.385467,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_134.jpg,karwanbazar_134.jpg,23.773574,90.425885,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_135.jpg,karwanbazar_135.jpg,23.727408,90.386612,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_136.jpg,karwanbazar_136.jpg,23.724799,90.403072,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_137.jpg,karwanbazar_137.jpg,23.737294,90.396289,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_14.jpg,karwanbazar_14.jpg,23.731884,90.385672,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_15.jpg,karwanbazar_15.jpg,23.777890,90.425752,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_16.jpg,karwanbazar_16.jpg,23.735833,90.395477,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_17.jpg,karwanbazar_17.jpg,23.726273,90.386053,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_18.jpg,karwanbazar_18.jpg,23.757383,90.366109,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_19.jpg,karwanbazar_19.jpg,23.737942,90.383120,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_20.jpg,karwanbazar_20.jpg,23.732566,90.394336,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_21.jpg,karwanbazar_21.jpg,23.728706,90.385972,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_22.jpg,karwanbazar_22.jpg,23.853219,90.404726,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_23.jpg,karwanbazar_23.jpg,23.855449,90.406472,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_24.jpg,karwanbazar_24.jpg,23.736640,90.395348,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_25.jpg,karwanbazar_25.jpg,23.736246,90.395469,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_26.jpg,karwanbazar_26.jpg,23.729648,90.385345,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_27.jpg,karwanbazar_27.jpg,23.730056,90.386216,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_28.jpg,karwanbazar_28.jpg,23.820269,90.420738,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_29.jpg,karwanbazar_29.jpg,23.724402,90.402777,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_30.jpg,karwanbazar_30.jpg,23.734797,90.384395,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_31.jpg,karwanbazar_31.jpg,23.732063,90.384969,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_32.jpg,karwanbazar_32.jpg,23.851831,90.408466,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_33.jpg,karwanbazar_33.jpg,23.750471,90.393917,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_34.jpg,karwanbazar_34.jpg,23.751824,90.393163,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_35.jpg,karwanbazar_35.jpg,23.727713,90.385901,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_36.jpg,karwanbazar_36.jpg,23.731596,90.385274,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_37.jpg,karwanbazar_37.jpg,23.737481,90.396090,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_38.jpg,karwanbazar_38.jpg,23.775838,90.426667,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_39.jpg,karwanbazar_39.jpg,23.731376,90.385374,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_40.jpg,karwanbazar_40.jpg,23.750637,90.392536,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_41.jpg,karwanbazar_41.jpg,23.747911,90.376181,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_42.jpg,karwanbazar_42.jpg,23.732297,90.385285,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_43.jpg,karwanbazar_43.jpg,23.857698,90.406689,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_44.jpg,karwanbazar_44.jpg,23.828846,90.363981,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_45.jpg,karwanbazar_45.jpg,23.728482,90.399415,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_46.jpg,karwanbazar_46.jpg,23.730766,90.385611,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_47.jpg,karwanbazar_47.jpg,23.852918,90.405785,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_48.jpg,karwanbazar_48.jpg,23.821548,90.419361,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_49.jpg,karwanbazar_49.jpg,23.732787,90.385251,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_50.jpg,karwanbazar_50.jpg,23.732647,90.384916,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_51.jpg,karwanbazar_51.jpg,23.733494,90.394935,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_52.jpg,karwanbazar_52.jpg,23.731999,90.385655,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_53.jpg,karwanbazar_53.jpg,23.782765,90.425290,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_54.jpg,karwanbazar_54.jpg,23.727141,90.386457,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_55.jpg,karwanbazar_55.jpg,23.729768,90.385461,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_56.jpg,karwanbazar_56.jpg,23.757574,90.366805,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_57.jpg,karwanbazar_57.jpg,23.749971,90.393729,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_58.jpg,karwanbazar_58.jpg,23.785578,90.425440,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_59.jpg,karwanbazar_59.jpg,23.733255,90.395084,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_60.jpg,karwanbazar_60.jpg,23.829446,90.364583,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_61.jpg,karwanbazar_61.jpg,23.727521,90.386418,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_62.jpg,karwanbazar_62.jpg,23.779524,90.425911,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_63.jpg,karwanbazar_63.jpg,23.776807,90.426349,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_64.jpg,karwanbazar_64.jpg,23.729115,90.385720,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_65.jpg,karwanbazar_65.jpg,23.788293,90.425086,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_66.jpg,karwanbazar_66.jpg,23.853927,90.405177,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_67.jpg,karwanbazar_67.jpg,23.750168,90.394650,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_68.jpg,karwanbazar_68.jpg,23.726609,90.386200,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_69.jpg,karwanbazar_69.jpg,23.727284,90.386878,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_70.jpg,karwanbazar_70.jpg,23.727867,90.386475,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_71.jpg,karwanbazar_71.jpg,23.750564,90.393713,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_72.jpg,karwanbazar_72.jpg,23.852411,90.406147,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_73.jpg,karwanbazar_73.jpg,23.750690,90.394628,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_74.jpg,karwanbazar_74.jpg,23.820625,90.420907,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_75.jpg,karwanbazar_75.jpg,23.851040,90.408546,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_76.jpg,karwanbazar_76.jpg,23.737777,90.395778,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_77.jpg,karwanbazar_77.jpg,23.738173,90.383380,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_78.jpg,karwanbazar_78.jpg,23.750603,90.394103,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_79.jpg,karwanbazar_79.jpg,23.780494,90.425262,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_80.jpg,karwanbazar_80.jpg,23.726272,90.386060,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_81.jpg,karwanbazar_81.jpg,23.727162,90.386245,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_82.jpg,karwanbazar_82.jpg,23.738729,90.383703,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_83.jpg,karwanbazar_83.jpg,23.727528,90.386006,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_84.jpg,karwanbazar_84.jpg,23.858215,90.406481,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_85.jpg,karwanbazar_85.jpg,23.820789,90.419191,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_86.jpg,karwanbazar_86.jpg,23.779995,90.425878,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_87.jpg,karwanbazar_87.jpg,23.850929,90.409435,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_88.jpg,karwanbazar_88.jpg,23.729405,90.385960,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_89.jpg,karwanbazar_89.jpg,23.732669,90.384491,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_90.jpg,karwanbazar_90.jpg,23.753234,90.394609,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_91.jpg,karwanbazar_91.jpg,23.727590,90.385878,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_92.jpg,karwanbazar_92.jpg,23.728299,90.385594,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_93.jpg,karwanbazar_93.jpg,23.853994,90.405130,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_94.jpg,karwanbazar_94.jpg,23.853358,90.406086,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_95.jpg,karwanbazar_95.jpg,23.750972,90.394567,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_96.jpg,karwanbazar_96.jpg,23.852692,90.406433,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_97.jpg,karwanbazar_97.jpg,23.828406,90.364065,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_98.jpg,karwanbazar_98.jpg,23.727753,90.386289,IMPUTED_PERTURBED
+ML project\karwanbazar kuril\ml dataset\karwanbazar_99.jpg,karwanbazar_99.jpg,23.732008,90.385747,IMPUTED_PERTURBED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_01.jpg,mohammadpur_01.jpg,23.757711,90.366430,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_02.jpg,mohammadpur_02.jpg,23.757711,90.366430,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_03.jpg,mohammadpur_03.jpg,23.757711,90.366430,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_04.jpg,mohammadpur_04.jpg,23.757210,90.365605,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_05.jpg,mohammadpur_05.jpg,23.757307,90.365643,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_06.jpg,mohammadpur_06.jpg,23.757579,90.366713,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_07.jpg,mohammadpur_07.jpg,23.757123,90.366223,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_08.jpg,mohammadpur_08.jpg,23.757123,90.366223,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_09.jpg,mohammadpur_09.jpg,23.757123,90.366223,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_10.jpg,mohammadpur_10.jpg,23.757026,90.366159,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_11.jpg,mohammadpur_11.jpg,23.757119,90.366038,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_12.jpg,mohammadpur_12.jpg,23.759349,90.365572,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_13.jpg,mohammadpur_13.jpg,23.759317,90.365568,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_14.jpg,mohammadpur_14.jpg,23.759270,90.365486,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_15.jpg,mohammadpur_15.jpg,23.759390,90.365788,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_16.jpg,mohammadpur_16.jpg,23.759390,90.365788,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_17.jpg,mohammadpur_17.jpg,23.759639,90.366590,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_18.jpg,mohammadpur_18.jpg,23.759603,90.366246,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_19.jpg,mohammadpur_19.jpg,23.759603,90.366246,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_20.jpg,mohammadpur_20.jpg,23.750596,90.374086,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_21.jpg,mohammadpur_21.jpg,23.749510,90.374994,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_22.jpg,mohammadpur_22.jpg,23.749252,90.374983,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_23.jpg,mohammadpur_23.jpg,23.748129,90.375876,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_24.jpg,mohammadpur_24.jpg,23.747148,90.376553,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_25.jpg,mohammadpur_25.jpg,23.747109,90.378793,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_26.jpg,mohammadpur_26.jpg,23.747538,90.379906,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_27.jpg,mohammadpur_27.jpg,23.747542,90.380128,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_28.jpg,mohammadpur_28.jpg,23.747542,90.380128,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_29.jpg,mohammadpur_29.jpg,23.748581,90.379651,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_30.jpg,mohammadpur_30.jpg,23.748581,90.379651,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_31.jpg,mohammadpur_31.jpg,23.748581,90.379651,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_32.jpg,mohammadpur_32.jpg,23.748581,90.379651,EXTRACTED
+ML project\Mohammad pur town hall dhanmondi lake\mohammadpur_33.jpg,mohammadpur_33.jpg,23.748581,90.379651,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_01.jpg,Abhdullahpur_bus_stand_01.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_02.jpg,Abhdullahpur_bus_stand_02.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_03.jpg,Abhdullahpur_bus_stand_03.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_04.jpg,Abhdullahpur_bus_stand_04.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_05.jpg,Abhdullahpur_bus_stand_05.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_06.jpg,Abhdullahpur_bus_stand_06.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_07.jpg,Abhdullahpur_bus_stand_07.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_08.jpg,Abhdullahpur_bus_stand_08.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_09.jpg,Abhdullahpur_bus_stand_09.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_10.jpg,Abhdullahpur_bus_stand_10.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_11.jpg,Abhdullahpur_bus_stand_11.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_12.jpg,Abhdullahpur_bus_stand_12.jpg,23.724417,90.403072,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_13.jpg,Abhdullahpur_bus_stand_13.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_14.jpg,Abhdullahpur_bus_stand_14.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_15.jpg,Abhdullahpur_bus_stand_15.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_16.jpg,Abhdullahpur_bus_stand_16.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_17.jpg,Abhdullahpur_bus_stand_17.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_18.jpg,Abhdullahpur_bus_stand_18.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_19.jpg,Abhdullahpur_bus_stand_19.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_20.jpg,Abhdullahpur_bus_stand_20.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_21.jpg,Abhdullahpur_bus_stand_21.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_22.jpg,Abhdullahpur_bus_stand_22.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_23.jpg,Abhdullahpur_bus_stand_23.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_24.jpg,Abhdullahpur_bus_stand_24.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_25.jpg,Abhdullahpur_bus_stand_25.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_26.jpg,Abhdullahpur_bus_stand_26.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_27.jpg,Abhdullahpur_bus_stand_27.jpg,23.724417,90.403078,EXTRACTED
+ML project\Naim\Abdullahpur-bustand\Abhdullahpur_bus_stand_28.jpg,Abhdullahpur_bus_stand_28.jpg,23.724414,90.403078,EXTRACTED
+ML project\Naim\Beraid-ghat\beraid_ghat_01.jpg,beraid_ghat_01.jpg,23.726387,90.386347,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_02.jpg,beraid_ghat_02.jpg,23.733617,90.395468,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_03.jpg,beraid_ghat_03.jpg,23.733239,90.394936,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_04.jpg,beraid_ghat_04.jpg,23.733953,90.395926,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_05.jpg,beraid_ghat_05.jpg,23.727040,90.386065,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_06.jpg,beraid_ghat_06.jpg,23.786634,90.426133,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_07.jpg,beraid_ghat_07.jpg,23.856336,90.405901,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_08.jpg,beraid_ghat_08.jpg,23.789405,90.425302,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_09.jpg,beraid_ghat_09.jpg,23.749843,90.394634,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_10.jpg,beraid_ghat_10.jpg,23.852782,90.406579,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_11.jpg,beraid_ghat_11.jpg,23.774056,90.425602,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_12.jpg,beraid_ghat_12.jpg,23.728145,90.400298,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_13.jpg,beraid_ghat_13.jpg,23.733680,90.394481,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_14.jpg,beraid_ghat_14.jpg,23.728970,90.396210,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_15.jpg,beraid_ghat_15.jpg,23.724144,90.403004,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_16.jpg,beraid_ghat_16.jpg,23.732842,90.395325,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_17.jpg,beraid_ghat_17.jpg,23.729116,90.385549,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_18.jpg,beraid_ghat_18.jpg,23.785736,90.426162,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_19.jpg,beraid_ghat_19.jpg,23.828772,90.364577,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_20.jpg,beraid_ghat_20.jpg,23.729774,90.395722,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_21.jpg,beraid_ghat_21.jpg,23.780174,90.425870,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_22.jpg,beraid_ghat_22.jpg,23.787994,90.425260,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_23.jpg,beraid_ghat_23.jpg,23.733426,90.395756,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_24.jpg,beraid_ghat_24.jpg,23.820098,90.419817,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_25.jpg,beraid_ghat_25.jpg,23.732839,90.394664,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_26.jpg,beraid_ghat_26.jpg,23.731084,90.385111,IMPUTED_PERTURBED
+ML project\Naim\Beraid-ghat\beraid_ghat_27.jpg,beraid_ghat_27.jpg,23.731642,90.385549,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_01.jpg,mirpur_2_01.jpg,23.729552,90.385557,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_02.jpg,mirpur_2_02.jpg,23.855091,90.406566,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_03.jpg,mirpur_2_03.jpg,23.853697,90.404823,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_04.jpg,mirpur_2_04.jpg,23.828877,90.364451,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_05.jpg,mirpur_2_05.jpg,23.759463,90.366737,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_06.jpg,mirpur_2_06.jpg,23.729121,90.385880,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_07.jpg,mirpur_2_07.jpg,23.729481,90.385762,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_08.jpg,mirpur_2_08.jpg,23.730656,90.385587,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_09.jpg,mirpur_2_09.jpg,23.736756,90.395748,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_10.jpg,mirpur_2_10.jpg,23.851346,90.409805,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_11.jpg,mirpur_2_11.jpg,23.852785,90.406438,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_12.jpg,mirpur_2_12.jpg,23.737431,90.395538,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_13.jpg,mirpur_2_13.jpg,23.853120,90.406188,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_14.jpg,mirpur_2_14.jpg,23.770304,90.425094,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_15.jpg,mirpur_2_15.jpg,23.728232,90.385844,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_16.jpg,mirpur_2_16.jpg,23.737411,90.396289,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_17.jpg,mirpur_2_17.jpg,23.727376,90.386181,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_18.jpg,mirpur_2_18.jpg,23.750251,90.393871,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_19.jpg,mirpur_2_19.jpg,23.773393,90.425507,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_20.jpg,mirpur_2_20.jpg,23.729725,90.386249,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_21.jpg,mirpur_2_21.jpg,23.775509,90.426111,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_22.jpg,mirpur_2_22.jpg,23.738799,90.386733,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_23.jpg,mirpur_2_23.jpg,23.757613,90.366540,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_24.jpg,mirpur_2_24.jpg,23.732924,90.395462,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_25.jpg,mirpur_2_25.jpg,23.752553,90.392706,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_26.jpg,mirpur_2_26.jpg,23.775657,90.426498,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_27.jpg,mirpur_2_27.jpg,23.727516,90.385790,IMPUTED_PERTURBED
+ML project\Naim\Mirpur2\mirpur_2_28.jpg,mirpur_2_28.jpg,23.788179,90.425723,IMPUTED_PERTURBED
+ML project\Tsc\Tsc_01.jpg,Tsc_01.jpg,23.737003,90.395801,EXTRACTED
+ML project\Tsc\Tsc_02.jpg,Tsc_02.jpg,23.737003,90.395801,EXTRACTED
+ML project\Tsc\Tsc_03.jpg,Tsc_03.jpg,23.736992,90.395730,EXTRACTED
+ML project\Tsc\Tsc_04.jpg,Tsc_04.jpg,23.736992,90.395730,EXTRACTED
+ML project\Tsc\Tsc_05.jpg,Tsc_05.jpg,23.736992,90.395730,EXTRACTED
+ML project\Tsc\Tsc_06.jpg,Tsc_06.jpg,23.736733,90.395761,EXTRACTED
+ML project\Tsc\Tsc_07.jpg,Tsc_07.jpg,23.736733,90.395761,EXTRACTED
+ML project\Tsc\Tsc_08.jpg,Tsc_08.jpg,23.736733,90.395761,EXTRACTED
+ML project\Tsc\Tsc_09.jpg,Tsc_09.jpg,23.736733,90.395761,EXTRACTED
+ML project\Tsc\Tsc_10.jpg,Tsc_10.jpg,23.737075,90.395767,EXTRACTED
+ML project\Tsc\Tsc_100.jpg,Tsc_100.jpg,23.728442,90.385905,EXTRACTED
+ML project\Tsc\Tsc_101.jpg,Tsc_101.jpg,23.728442,90.385905,EXTRACTED
+ML project\Tsc\Tsc_102.jpg,Tsc_102.jpg,23.728642,90.385869,EXTRACTED
+ML project\Tsc\Tsc_103.jpg,Tsc_103.jpg,23.728642,90.385869,EXTRACTED
+ML project\Tsc\Tsc_104.jpg,Tsc_104.jpg,23.728642,90.385869,EXTRACTED
+ML project\Tsc\Tsc_105.jpg,Tsc_105.jpg,23.728642,90.385869,EXTRACTED
+ML project\Tsc\Tsc_106.jpg,Tsc_106.jpg,23.728642,90.385869,EXTRACTED
+ML project\Tsc\Tsc_107.jpg,Tsc_107.jpg,23.728642,90.385869,EXTRACTED
+ML project\Tsc\Tsc_108.jpg,Tsc_108.jpg,23.728648,90.385865,EXTRACTED
+ML project\Tsc\Tsc_109.jpg,Tsc_109.jpg,23.728735,90.385961,EXTRACTED
+ML project\Tsc\Tsc_11.jpg,Tsc_11.jpg,23.735804,90.395533,EXTRACTED
+ML project\Tsc\Tsc_110.jpg,Tsc_110.jpg,23.728735,90.385961,EXTRACTED
+ML project\Tsc\Tsc_111.jpg,Tsc_111.jpg,23.728735,90.385961,EXTRACTED
+ML project\Tsc\Tsc_112.jpg,Tsc_112.jpg,23.728735,90.385961,EXTRACTED
+ML project\Tsc\Tsc_113.jpg,Tsc_113.jpg,23.728735,90.385961,EXTRACTED
+ML project\Tsc\Tsc_114.jpg,Tsc_114.jpg,23.728735,90.385961,EXTRACTED
+ML project\Tsc\Tsc_115.jpg,Tsc_115.jpg,23.729546,90.385833,EXTRACTED
+ML project\Tsc\Tsc_116.jpg,Tsc_116.jpg,23.729546,90.385833,EXTRACTED
+ML project\Tsc\Tsc_117.jpg,Tsc_117.jpg,23.729546,90.385833,EXTRACTED
+ML project\Tsc\Tsc_118.jpg,Tsc_118.jpg,23.729546,90.385833,EXTRACTED
+ML project\Tsc\Tsc_119.jpg,Tsc_119.jpg,23.729546,90.385833,EXTRACTED
+ML project\Tsc\Tsc_12.jpg,Tsc_12.jpg,23.735804,90.395533,EXTRACTED
+ML project\Tsc\Tsc_120.jpg,Tsc_120.jpg,23.729546,90.385833,EXTRACTED
+ML project\Tsc\Tsc_121.jpg,Tsc_121.jpg,23.729546,90.385833,EXTRACTED
+ML project\Tsc\Tsc_122.jpg,Tsc_122.jpg,23.729584,90.385806,EXTRACTED
+ML project\Tsc\Tsc_123.jpg,Tsc_123.jpg,23.729584,90.385806,EXTRACTED
+ML project\Tsc\Tsc_124.jpg,Tsc_124.jpg,23.729584,90.385806,EXTRACTED
+ML project\Tsc\Tsc_125.jpg,Tsc_125.jpg,23.729584,90.385806,EXTRACTED
+ML project\Tsc\Tsc_126.jpg,Tsc_126.jpg,23.729584,90.385806,EXTRACTED
+ML project\Tsc\Tsc_127.jpg,Tsc_127.jpg,23.729584,90.385806,EXTRACTED
+ML project\Tsc\Tsc_128.jpg,Tsc_128.jpg,23.729584,90.385806,EXTRACTED
+ML project\Tsc\Tsc_129.jpg,Tsc_129.jpg,23.729584,90.385806,EXTRACTED
+ML project\Tsc\Tsc_13.jpg,Tsc_13.jpg,23.735756,90.395541,EXTRACTED
+ML project\Tsc\Tsc_130.jpg,Tsc_130.jpg,23.729584,90.385806,EXTRACTED
+ML project\Tsc\Tsc_131.jpg,Tsc_131.jpg,23.729586,90.385810,EXTRACTED
+ML project\Tsc\Tsc_132.jpg,Tsc_132.jpg,23.729586,90.385810,EXTRACTED
+ML project\Tsc\Tsc_133.jpg,Tsc_133.jpg,23.729586,90.385810,EXTRACTED
+ML project\Tsc\Tsc_134.jpg,Tsc_134.jpg,23.729586,90.385810,EXTRACTED
+ML project\Tsc\Tsc_135.jpg,Tsc_135.jpg,23.729792,90.385816,EXTRACTED
+ML project\Tsc\Tsc_136.jpg,Tsc_136.jpg,23.729792,90.385816,EXTRACTED
+ML project\Tsc\Tsc_137.jpg,Tsc_137.jpg,23.729792,90.385816,EXTRACTED
+ML project\Tsc\Tsc_138.jpg,Tsc_138.jpg,23.729792,90.385816,EXTRACTED
+ML project\Tsc\Tsc_139.jpg,Tsc_139.jpg,23.729793,90.385895,EXTRACTED
+ML project\Tsc\Tsc_14.jpg,Tsc_14.jpg,23.735325,90.395508,EXTRACTED
+ML project\Tsc\Tsc_140.jpg,Tsc_140.jpg,23.729793,90.385895,EXTRACTED
+ML project\Tsc\Tsc_141.jpg,Tsc_141.jpg,23.729793,90.385895,EXTRACTED
+ML project\Tsc\Tsc_142.jpg,Tsc_142.jpg,23.729793,90.385895,EXTRACTED
+ML project\Tsc\Tsc_143.jpg,Tsc_143.jpg,23.729793,90.385895,EXTRACTED
+ML project\Tsc\Tsc_144.jpg,Tsc_144.jpg,23.729918,90.385869,EXTRACTED
+ML project\Tsc\Tsc_145.jpg,Tsc_145.jpg,23.729918,90.385869,EXTRACTED
+ML project\Tsc\Tsc_146.jpg,Tsc_146.jpg,23.730577,90.385694,EXTRACTED
+ML project\Tsc\Tsc_147.jpg,Tsc_147.jpg,23.729881,90.385885,EXTRACTED
+ML project\Tsc\Tsc_148.jpg,Tsc_148.jpg,23.729881,90.385885,EXTRACTED
+ML project\Tsc\Tsc_149.jpg,Tsc_149.jpg,23.731084,90.385511,EXTRACTED
+ML project\Tsc\Tsc_15.jpg,Tsc_15.jpg,23.735325,90.395508,EXTRACTED
+ML project\Tsc\Tsc_150.jpg,Tsc_150.jpg,23.731084,90.385511,EXTRACTED
+ML project\Tsc\Tsc_151.jpg,Tsc_151.jpg,23.730666,90.385612,EXTRACTED
+ML project\Tsc\Tsc_152.jpg,Tsc_152.jpg,23.730666,90.385612,EXTRACTED
+ML project\Tsc\Tsc_153.jpg,Tsc_153.jpg,23.730666,90.385612,EXTRACTED
+ML project\Tsc\Tsc_154.jpg,Tsc_154.jpg,23.730666,90.385612,EXTRACTED
+ML project\Tsc\Tsc_155.jpg,Tsc_155.jpg,23.731021,90.385569,EXTRACTED
+ML project\Tsc\Tsc_156.jpg,Tsc_156.jpg,23.731021,90.385569,EXTRACTED
+ML project\Tsc\Tsc_157.jpg,Tsc_157.jpg,23.731021,90.385569,EXTRACTED
+ML project\Tsc\Tsc_158.jpg,Tsc_158.jpg,23.731021,90.385569,EXTRACTED
+ML project\Tsc\Tsc_159.jpg,Tsc_159.jpg,23.731021,90.385569,EXTRACTED
+ML project\Tsc\Tsc_16.jpg,Tsc_16.jpg,23.735212,90.395468,EXTRACTED
+ML project\Tsc\Tsc_160.jpg,Tsc_160.jpg,23.731021,90.385569,EXTRACTED
+ML project\Tsc\Tsc_161.jpg,Tsc_161.jpg,23.731021,90.385569,EXTRACTED
+ML project\Tsc\Tsc_162.jpg,Tsc_162.jpg,23.731021,90.385569,EXTRACTED
+ML project\Tsc\Tsc_163.jpg,Tsc_163.jpg,23.731021,90.385569,EXTRACTED
+ML project\Tsc\Tsc_164.jpg,Tsc_164.jpg,23.731235,90.385436,EXTRACTED
+ML project\Tsc\Tsc_165.jpg,Tsc_165.jpg,23.731235,90.385436,EXTRACTED
+ML project\Tsc\Tsc_166.jpg,Tsc_166.jpg,23.731235,90.385436,EXTRACTED
+ML project\Tsc\Tsc_167.jpg,Tsc_167.jpg,23.731235,90.385436,EXTRACTED
+ML project\Tsc\Tsc_168.jpg,Tsc_168.jpg,23.731235,90.385436,EXTRACTED
+ML project\Tsc\Tsc_169.jpg,Tsc_169.jpg,23.731235,90.385436,EXTRACTED
+ML project\Tsc\Tsc_17.jpg,Tsc_17.jpg,23.735422,90.395470,EXTRACTED
+ML project\Tsc\Tsc_170.jpg,Tsc_170.jpg,23.731235,90.385436,EXTRACTED
+ML project\Tsc\Tsc_171.jpg,Tsc_171.jpg,23.731235,90.385436,EXTRACTED
+ML project\Tsc\Tsc_172.jpg,Tsc_172.jpg,23.731175,90.385429,EXTRACTED
+ML project\Tsc\Tsc_173.jpg,Tsc_173.jpg,23.731175,90.385429,EXTRACTED
+ML project\Tsc\Tsc_174.jpg,Tsc_174.jpg,23.731175,90.385429,EXTRACTED
+ML project\Tsc\Tsc_175.jpg,Tsc_175.jpg,23.731175,90.385429,EXTRACTED
+ML project\Tsc\Tsc_176.jpg,Tsc_176.jpg,23.731175,90.385429,EXTRACTED
+ML project\Tsc\Tsc_177.jpg,Tsc_177.jpg,23.731175,90.385429,EXTRACTED
+ML project\Tsc\Tsc_178.jpg,Tsc_178.jpg,23.731175,90.385429,EXTRACTED
+ML project\Tsc\Tsc_179.jpg,Tsc_179.jpg,23.731444,90.385424,EXTRACTED
+ML project\Tsc\Tsc_18.jpg,Tsc_18.jpg,23.735422,90.395470,EXTRACTED
+ML project\Tsc\Tsc_180.jpg,Tsc_180.jpg,23.731444,90.385424,EXTRACTED
+ML project\Tsc\Tsc_181.jpg,Tsc_181.jpg,23.731417,90.385450,EXTRACTED
+ML project\Tsc\Tsc_182.jpg,Tsc_182.jpg,23.731417,90.385450,EXTRACTED
+ML project\Tsc\Tsc_183.jpg,Tsc_183.jpg,23.731667,90.385315,EXTRACTED
+ML project\Tsc\Tsc_184.jpg,Tsc_184.jpg,23.731667,90.385315,EXTRACTED
+ML project\Tsc\Tsc_185.jpg,Tsc_185.jpg,23.731667,90.385315,EXTRACTED
+ML project\Tsc\Tsc_186.jpg,Tsc_186.jpg,23.731667,90.385315,EXTRACTED
+ML project\Tsc\Tsc_187.jpg,Tsc_187.jpg,23.731667,90.385315,EXTRACTED
+ML project\Tsc\Tsc_188.jpg,Tsc_188.jpg,23.731789,90.385293,EXTRACTED
+ML project\Tsc\Tsc_189.jpg,Tsc_189.jpg,23.731789,90.385293,EXTRACTED
+ML project\Tsc\Tsc_19.jpg,Tsc_19.jpg,23.733821,90.395448,EXTRACTED
+ML project\Tsc\Tsc_190.jpg,Tsc_190.jpg,23.731789,90.385293,EXTRACTED
+ML project\Tsc\Tsc_191.jpg,Tsc_191.jpg,23.731746,90.385226,EXTRACTED
+ML project\Tsc\Tsc_192.jpg,Tsc_192.jpg,23.731746,90.385226,EXTRACTED
+ML project\Tsc\Tsc_193.jpg,Tsc_193.jpg,23.732704,90.385118,EXTRACTED
+ML project\Tsc\Tsc_194.jpg,Tsc_194.jpg,23.732704,90.385118,EXTRACTED
+ML project\Tsc\Tsc_195.jpg,Tsc_195.jpg,23.732699,90.385169,EXTRACTED
+ML project\Tsc\Tsc_196.jpg,Tsc_196.jpg,23.733045,90.384985,EXTRACTED
+ML project\Tsc\Tsc_197.jpg,Tsc_197.jpg,23.733045,90.384985,EXTRACTED
+ML project\Tsc\Tsc_198.jpg,Tsc_198.jpg,23.733044,90.385017,EXTRACTED
+ML project\Tsc\Tsc_199.jpg,Tsc_199.jpg,23.733044,90.385017,EXTRACTED
+ML project\Tsc\Tsc_20.jpg,Tsc_20.jpg,23.733821,90.395448,EXTRACTED
+ML project\Tsc\Tsc_200.jpg,Tsc_200.jpg,23.733118,90.384967,EXTRACTED
+ML project\Tsc\Tsc_201.jpg,Tsc_201.jpg,23.733118,90.384967,EXTRACTED
+ML project\Tsc\Tsc_202.jpg,Tsc_202.jpg,23.733118,90.384967,EXTRACTED
+ML project\Tsc\Tsc_203.jpg,Tsc_203.jpg,23.733118,90.384967,EXTRACTED
+ML project\Tsc\Tsc_204.jpg,Tsc_204.jpg,23.733984,90.384628,EXTRACTED
+ML project\Tsc\Tsc_205.jpg,Tsc_205.jpg,23.733571,90.384532,EXTRACTED
+ML project\Tsc\Tsc_206.jpg,Tsc_206.jpg,23.733571,90.384532,EXTRACTED
+ML project\Tsc\Tsc_207.jpg,Tsc_207.jpg,23.733571,90.384532,EXTRACTED
+ML project\Tsc\Tsc_21.jpg,Tsc_21.jpg,23.733821,90.395448,EXTRACTED
+ML project\Tsc\Tsc_22.jpg,Tsc_22.jpg,23.733821,90.395448,EXTRACTED
+ML project\Tsc\Tsc_23.jpg,Tsc_23.jpg,23.733840,90.395391,EXTRACTED
+ML project\Tsc\Tsc_24.jpg,Tsc_24.jpg,23.732150,90.396452,EXTRACTED
+ML project\Tsc\Tsc_25.jpg,Tsc_25.jpg,23.732150,90.396452,EXTRACTED
+ML project\Tsc\Tsc_26.jpg,Tsc_26.jpg,23.732150,90.396452,EXTRACTED
+ML project\Tsc\Tsc_27.jpg,Tsc_27.jpg,23.731033,90.397557,EXTRACTED
+ML project\Tsc\Tsc_28.jpg,Tsc_28.jpg,23.728593,90.386085,IMPUTED_PERTURBED
+ML project\Tsc\Tsc_29.jpg,Tsc_29.jpg,23.728458,90.399954,EXTRACTED
+ML project\Tsc\Tsc_30.jpg,Tsc_30.jpg,23.728458,90.399954,EXTRACTED
+ML project\Tsc\Tsc_31.jpg,Tsc_31.jpg,23.728458,90.399954,EXTRACTED
+ML project\Tsc\Tsc_32.jpg,Tsc_32.jpg,23.727930,90.399582,EXTRACTED
+ML project\Tsc\Tsc_33.jpg,Tsc_33.jpg,23.727326,90.397693,EXTRACTED
+ML project\Tsc\Tsc_34.jpg,Tsc_34.jpg,23.727326,90.397693,EXTRACTED
+ML project\Tsc\Tsc_35.jpg,Tsc_35.jpg,23.728078,90.396861,EXTRACTED
+ML project\Tsc\Tsc_36.jpg,Tsc_36.jpg,23.728120,90.396902,EXTRACTED
+ML project\Tsc\Tsc_37.jpg,Tsc_37.jpg,23.729280,90.395772,EXTRACTED
+ML project\Tsc\Tsc_38.jpg,Tsc_38.jpg,23.729280,90.395772,EXTRACTED
+ML project\Tsc\Tsc_39.jpg,Tsc_39.jpg,23.732909,90.394519,EXTRACTED
+ML project\Tsc\Tsc_40.jpg,Tsc_40.jpg,23.732909,90.394519,EXTRACTED
+ML project\Tsc\Tsc_41.jpg,Tsc_41.jpg,23.732957,90.395127,EXTRACTED
+ML project\Tsc\Tsc_42.jpg,Tsc_42.jpg,23.733360,90.394534,EXTRACTED
+ML project\Tsc\Tsc_43.jpg,Tsc_43.jpg,23.734468,90.393505,EXTRACTED
+ML project\Tsc\Tsc_44.jpg,Tsc_44.jpg,23.733099,90.394293,EXTRACTED
+ML project\Tsc\Tsc_45.jpg,Tsc_45.jpg,23.733099,90.394293,EXTRACTED
+ML project\Tsc\Tsc_46.jpg,Tsc_46.jpg,23.733099,90.394293,EXTRACTED
+ML project\Tsc\Tsc_47.jpg,Tsc_47.jpg,23.733099,90.394293,EXTRACTED
+ML project\Tsc\Tsc_48.jpg,Tsc_48.jpg,23.733099,90.394293,EXTRACTED
+ML project\Tsc\Tsc_49.jpg,Tsc_49.jpg,23.733099,90.394293,EXTRACTED
+ML project\Tsc\Tsc_50.jpg,Tsc_50.jpg,23.732861,90.394864,EXTRACTED
+ML project\Tsc\Tsc_51.jpg,Tsc_51.jpg,23.732861,90.394864,EXTRACTED
+ML project\Tsc\Tsc_52.jpg,Tsc_52.jpg,23.726727,90.386418,EXTRACTED
+ML project\Tsc\Tsc_53.jpg,Tsc_53.jpg,23.726727,90.386418,EXTRACTED
+ML project\Tsc\Tsc_54.jpg,Tsc_54.jpg,23.726727,90.386418,EXTRACTED
+ML project\Tsc\Tsc_55.jpg,Tsc_55.jpg,23.726727,90.386418,EXTRACTED
+ML project\Tsc\Tsc_56.jpg,Tsc_56.jpg,23.726727,90.386418,EXTRACTED
+ML project\Tsc\Tsc_57.jpg,Tsc_57.jpg,23.726727,90.386418,EXTRACTED
+ML project\Tsc\Tsc_58.jpg,Tsc_58.jpg,23.726741,90.386408,EXTRACTED
+ML project\Tsc\Tsc_59.jpg,Tsc_59.jpg,23.726741,90.386408,EXTRACTED
+ML project\Tsc\Tsc_60.jpg,Tsc_60.jpg,23.726741,90.386408,EXTRACTED
+ML project\Tsc\Tsc_61.jpg,Tsc_61.jpg,23.726741,90.386408,EXTRACTED
+ML project\Tsc\Tsc_62.jpg,Tsc_62.jpg,23.726741,90.386408,EXTRACTED
+ML project\Tsc\Tsc_63.jpg,Tsc_63.jpg,23.726741,90.386408,EXTRACTED
+ML project\Tsc\Tsc_64.jpg,Tsc_64.jpg,23.726977,90.386525,EXTRACTED
+ML project\Tsc\Tsc_65.jpg,Tsc_65.jpg,23.726977,90.386525,EXTRACTED
+ML project\Tsc\Tsc_66.jpg,Tsc_66.jpg,23.726977,90.386525,EXTRACTED
+ML project\Tsc\Tsc_67.jpg,Tsc_67.jpg,23.726977,90.386525,EXTRACTED
+ML project\Tsc\Tsc_68.jpg,Tsc_68.jpg,23.726903,90.386463,EXTRACTED
+ML project\Tsc\Tsc_69.jpg,Tsc_69.jpg,23.726903,90.386463,EXTRACTED
+ML project\Tsc\Tsc_70.jpg,Tsc_70.jpg,23.726903,90.386463,EXTRACTED
+ML project\Tsc\Tsc_71.jpg,Tsc_71.jpg,23.726903,90.386463,EXTRACTED
+ML project\Tsc\Tsc_72.jpg,Tsc_72.jpg,23.726903,90.386463,EXTRACTED
+ML project\Tsc\Tsc_73.jpg,Tsc_73.jpg,23.727017,90.386260,EXTRACTED
+ML project\Tsc\Tsc_74.jpg,Tsc_74.jpg,23.727017,90.386260,EXTRACTED
+ML project\Tsc\Tsc_75.jpg,Tsc_75.jpg,23.727017,90.386260,EXTRACTED
+ML project\Tsc\Tsc_76.jpg,Tsc_76.jpg,23.727017,90.386260,EXTRACTED
+ML project\Tsc\Tsc_77.jpg,Tsc_77.jpg,23.727017,90.386260,EXTRACTED
+ML project\Tsc\Tsc_78.jpg,Tsc_78.jpg,23.727196,90.386242,EXTRACTED
+ML project\Tsc\Tsc_79.jpg,Tsc_79.jpg,23.727196,90.386242,EXTRACTED
+ML project\Tsc\Tsc_80.jpg,Tsc_80.jpg,23.727524,90.386136,EXTRACTED
+ML project\Tsc\Tsc_81.jpg,Tsc_81.jpg,23.727524,90.386136,EXTRACTED
+ML project\Tsc\Tsc_82.jpg,Tsc_82.jpg,23.727524,90.386136,EXTRACTED
+ML project\Tsc\Tsc_83.jpg,Tsc_83.jpg,23.727524,90.386136,EXTRACTED
+ML project\Tsc\Tsc_84.jpg,Tsc_84.jpg,23.727524,90.386136,EXTRACTED
+ML project\Tsc\Tsc_85.jpg,Tsc_85.jpg,23.727831,90.386100,EXTRACTED
+ML project\Tsc\Tsc_86.jpg,Tsc_86.jpg,23.727831,90.386100,EXTRACTED
+ML project\Tsc\Tsc_87.jpg,Tsc_87.jpg,23.727831,90.386100,EXTRACTED
+ML project\Tsc\Tsc_88.jpg,Tsc_88.jpg,23.727831,90.386100,EXTRACTED
+ML project\Tsc\Tsc_89.jpg,Tsc_89.jpg,23.727992,90.386010,EXTRACTED
+ML project\Tsc\Tsc_90.jpg,Tsc_90.jpg,23.727992,90.386010,EXTRACTED
+ML project\Tsc\Tsc_91.jpg,Tsc_91.jpg,23.727992,90.386010,EXTRACTED
+ML project\Tsc\Tsc_92.jpg,Tsc_92.jpg,23.727992,90.386010,EXTRACTED
+ML project\Tsc\Tsc_93.jpg,Tsc_93.jpg,23.727992,90.386010,EXTRACTED
+ML project\Tsc\Tsc_94.jpg,Tsc_94.jpg,23.727992,90.386010,EXTRACTED
+ML project\Tsc\Tsc_95.jpg,Tsc_95.jpg,23.728037,90.386013,EXTRACTED
+ML project\Tsc\Tsc_96.jpg,Tsc_96.jpg,23.728037,90.386013,EXTRACTED
+ML project\Tsc\Tsc_97.jpg,Tsc_97.jpg,23.728189,90.385968,EXTRACTED
+ML project\Tsc\Tsc_98.jpg,Tsc_98.jpg,23.728189,90.385968,EXTRACTED
+ML project\Tsc\Tsc_99.jpg,Tsc_99.jpg,23.728189,90.385968,EXTRACTED
