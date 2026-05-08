@@ -81,7 +81,7 @@ The dataset includes GPS coordinates (latitude/longitude) for each image, enabli
 |---|---|
 | Abdullah Al Khobaer | Data Collection, Research Design & Methodology |
 | Mithila Arunima Majumder | Team Member |
-| Koushik Kumar Roy | Team Member |
+| Koushik Kumar Roy | Data Collection , Code impletation and training |
 | Md Jannatul Nayeem | Team Member |
 | Rifat Sumaiya Porag | Team Member |
 
